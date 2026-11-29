@@ -1115,14 +1115,13 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/css/footermotion.css">
-    - <link rel="stylesheet" href="/css/scrollbar.css">
-    - <link rel="stylesheet" href="//at.alicdn.com/t/font_2440505_a5eo7su26z8.css">
+    # scrollbar.css 和 iconfont 在 _config.butterfly.yml 的 inject 里异步加载，这里不重复
     # - <link rel="stylesheet" href="/xxx.css">
   bottom:
     - <script defer src="/live2d-widget/autoload.js"></script>
     # chatroom.js removed - was Gitter-specific configuration (Gitter is defunct)
     # - <script src = "/js/smoothscrolling.js"></script>
-    - <script>(function(w,d, s, id) {if(typeof(w.webpushr)!=='undefined') return;w.webpushr=w.webpushr||function(){(w.webpushr.q=w.webpushr.q||[]).push(arguments)};var js, fjs = d.getElementsByTagName(s)[0];js = d.createElement(s); js.id = id;js.async=1;js.src = "https://cdn.webpushr.com/app.min.js";fjs.parentNode.appendChild(js);}(window,document, 'script', 'webpushr-jssdk'));webpushr('setup',{'key':'BKopqw2sndqlCRgR180vtiuWkmgwWUs-JztYwDNvno_kE7h9x2FYp7bLbT01h5rkgnAp_hGBA7MmYayEYDDLTfE' });</script>
+    # webpushr 由 hexo-web-push-notification 插件注入，scripts/webpushr-single-sw.js 让它复用 sw.js
     # - <script src="xxxx"></script>
 
 

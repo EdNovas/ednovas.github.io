@@ -5,8 +5,8 @@
 # Site
 title: EdNovas的小站
 subtitle: ''
-description: ''
-keywords: EdNovas
+description: 'EdNovas的小站，记录 VPS 与独立服务器的促销和测评、建站教程、Cloudflare 和自建服务的折腾过程，还有 Windows 软件与数码测评。'
+keywords: EdNovas, VPS, 独立服务器, 黑五, 建站教程, Cloudflare, 自建服务
 author: EdNovas
 language: en
 timezone: ''
@@ -151,6 +151,9 @@ service_worker:
   # 注意，此处的文件类型就是会缓存下来的所有文件类型，如果不需要缓存那么多，
   # 而只是想判断网页更新与否，缓存html和xml即可。
   stripPrefix: public
+  # webpushr 的推送处理并进 sw.js，不再单独注册 webpushr-sw.js（两个 SW 抢同一个 scope 会让“操作通知”每次刷新都弹）
+  importScripts:
+    - https://cdn.webpushr.com/sw-server.min.js
   verbose: false
   runtimeCaching:
     # CDNs - should be cacheFirst, since they should be used specific versions so should not change

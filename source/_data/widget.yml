@@ -1,6 +1,7 @@
-- class_name: user-map
-  id_name: user-map
-  name: 訪客地圖
-  icon: fas fa-heartbeat
-  order:
-  html: '<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=wrUV1d5nKLrgx0hVLMnVEH1QZ2n_rsp0r62ZeW4WEyo"></script>'
+# 訪客地圖（clustrmaps）先停用：globe.js 已经连不上，它的 iframe 还会从 staticfile.org 加载 jQuery 和字体，拖慢首页。要恢复就去掉下面的注释。
+# - class_name: user-map
+#   id_name: user-map
+#   name: 訪客地圖
+#   icon: fas fa-heartbeat
+#   order:
+#   html: '<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=wrUV1d5nKLrgx0hVLMnVEH1QZ2n_rsp0r62ZeW4WEyo"></script>'

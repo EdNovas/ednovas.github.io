@@ -497,7 +497,7 @@ comments:
   text: true # Display the comment name next to the button
   # lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
-  lazyload: false
+  lazyload: true
   count: false # Display comment count in post's top_img
   card_post_count: true # Display comment count in Home Page
 
@@ -648,7 +648,7 @@ baidu_analytics:
 
 # Google Analytics
 # https://analytics.google.com/analytics/web/
-google_analytics: UA-185849872-1
+google_analytics: G-YD0DR40JLW # 原 UA-185849872-1 已停用，它会再自动加载这个 GA4，直接用 GA4 少一个 gtag
 
 # Tencent Analytics ID
 # https://mta.qq.com
@@ -1090,7 +1090,7 @@ pangu:
 # Lazyload (圖片懶加載)
 # https://github.com/verlok/lazyload
 lazyload:
-  enable: false
+  enable: true
   post: /img/pics/33063918.gif
 
 # PWA
@@ -1100,10 +1100,10 @@ pwa:
   enable: true
   manifest: /manifest.json
   theme_color: '#000000'
-  apple_touch_icon: /image/siteicon/apple-touch-icon.png
-  favicon_32_32: /image/siteicon/32.png
-  favicon_16_16: /image/siteicon/16.png
-  mask_icon: /image/siteicon/safari-pinned-tab.svg
+  apple_touch_icon: /img/siteicon/apple-touch-icon.png
+  favicon_32_32: /img/siteicon/favicon-32x32.png
+  favicon_16_16: /img/siteicon/favicon-16x16.png
+  mask_icon: /img/siteicon/safari-pinned-tab.svg
 
 # Open graph meta tags
 # https://developers.facebook.com/docs/sharing/webmasters/
@@ -1118,14 +1118,14 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/css/footermotion.css">
-    - <link rel="stylesheet" href="/css/scrollbar.css">
-    - <link rel="stylesheet" href="//at.alicdn.com/t/font_2440505_a5eo7su26z8.css">
+    - <link rel="stylesheet" href="/css/scrollbar.css" media="print" onload="this.media='all'">
+    - <link rel="stylesheet" href="//at.alicdn.com/t/font_2440505_a5eo7su26z8.css" media="print" onload="this.media='all'">
     # - <link rel="stylesheet" href="/xxx.css">
   bottom:
-    - <script src="https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.0/dist/autoload.js"></script>
-    - <script src = "/js/chatroom.js"></script><script src="https://sidecar.gitter.im/dist/sidecar.v1.js" async defer></script>
+    # live2d autoload is already loaded via theme _config.yml at /live2d-widget/autoload.js
+    # chatroom.js removed - was Gitter-specific configuration (Gitter is defunct)
     - <script src = "/js/smoothscrolling.js"></script>
-    - <script>(function(w,d, s, id) {if(typeof(w.webpushr)!=='undefined') return;w.webpushr=w.webpushr||function(){(w.webpushr.q=w.webpushr.q||[]).push(arguments)};var js, fjs = d.getElementsByTagName(s)[0];js = d.createElement(s); js.id = id;js.async=1;js.src = "https://cdn.webpushr.com/app.min.js";fjs.parentNode.appendChild(js);}(window,document, 'script', 'webpushr-jssdk'));webpushr('setup',{'key':'BKopqw2sndqlCRgR180vtiuWkmgwWUs-JztYwDNvno_kE7h9x2FYp7bLbT01h5rkgnAp_hGBA7MmYayEYDDLTfE' });</script>
+    # webpushr 由 hexo-web-push-notification 插件注入，scripts/webpushr-single-sw.js 让它复用 sw.js，这里不再重复注入
     # - <script src="xxxx"></script>
 
 
@@ -1136,7 +1136,7 @@ inject:
 CDN:
   # main
   main_css: /css/index.css
-  jquery: https://cdn.jsdelivr.net/npm/jquery@latest/dist/jquery.min.js
+  jquery: https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js
   main: /js/main.js
   utils: /js/utils.js
   # custom
@@ -1162,8 +1162,8 @@ CDN:
 
   # share
   addtoany: https://static.addtoany.com/menu/page.js
-  sharejs: https://cdn.jsdelivr.net/npm/social-share.js/dist/js/social-share.min.js
-  sharejs_css: https://cdn.jsdelivr.net/npm/social-share.js/dist/css/share.min.css
+  sharejs: https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/js/social-share.min.js
+  sharejs_css: https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/css/share.min.css
 
   # search
   local_search: /js/search/local-search.js
@@ -1186,19 +1186,19 @@ CDN:
   canvas_fluttering_ribbon: https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/canvas-fluttering-ribbon.min.js
   canvas_nest: https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/canvas-nest.min.js
 
-  lazyload: https://cdn.jsdelivr.net/npm/vanilla-lazyload/dist/lazyload.iife.min.js
-  instantpage: https://cdn.jsdelivr.net/npm/instant.page/instantpage.min.js
-  typed: https://cdn.jsdelivr.net/npm/typed.js/lib/typed.min.js
-  pangu: https://cdn.jsdelivr.net/npm/pangu/dist/browser/pangu.min.js
+  lazyload: https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js
+  instantpage: https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js
+  typed: https://cdn.jsdelivr.net/npm/typed.js@3.0.0/lib/typed.min.js
+  pangu: https://cdn.jsdelivr.net/npm/pangu@4.0.7/dist/browser/pangu.min.js
 
   # photo
-  fancybox_css: https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.css
-  fancybox: https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.js
-  medium_zoom: https://cdn.jsdelivr.net/npm/medium-zoom/dist/medium-zoom.min.js
+  fancybox_css: https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css
+  fancybox: https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js
+  medium_zoom: https://cdn.jsdelivr.net/npm/medium-zoom@1.1.2/dist/medium-zoom.min.js
 
   # snackbar
-  snackbar_css: https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.css
-  snackbar: https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.js
+  snackbar_css: https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css
+  snackbar: https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js
 
   # effect
   activate_power_mode: https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/activate-power-mode.min.js
@@ -1207,7 +1207,7 @@ CDN:
   ClickShowText: https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/click-show-text.min.js
 
   # fontawesome
-  fontawesome: https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css
+  fontawesome: https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css
 
   # Conversion between Traditional and Simplified Chinese
   translate: /js/tw_cn.js

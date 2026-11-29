@@ -5,13 +5,13 @@ nav#nav
   #menus
     if (theme.algolia_search.enable || theme.local_search.enable)
       #search-button
-        a.site-page.social-icon.search
+        a.site-page.social-icon.search(role="button" aria-label=_p("search"))
           i.fas.fa-search.fa-fw
           span=' '+_p('search')
     !=fragment_cache('menus', function(){return partial('includes/header/menu_item')})
 
     #toggle-menu
-      a.site-page
+      a.site-page(role="button" aria-label="menu")
         i.fas.fa-bars.fa-fw
 
 
