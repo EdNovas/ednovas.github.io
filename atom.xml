@@ -6,7 +6,7 @@
   <link href="https://ednovas.xyz/atom.xml" rel="self"/>
   
   <link href="https://ednovas.xyz/"/>
-  <updated>2026-11-28T01:22:50.341Z</updated>
+  <updated>2026-11-29T21:19:48.163Z</updated>
   <id>https://ednovas.xyz/</id>
   
   <author>
@@ -21,12 +21,15 @@
     <link href="https://ednovas.xyz/2026/11/19/blackfriday2026/"/>
     <id>https://ednovas.xyz/2026/11/19/blackfriday2026/</id>
     <published>2026-11-19T22:30:00.000Z</published>
-    <updated>2026-11-28T01:22:50.341Z</updated>
+    <updated>2026-11-29T21:19:48.163Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;整理时间 2026-11-19，价格和库存以商家页面为准。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;11-30 更新：补上了 LowEndTalk 闪购第一天剩下的、第二天全部和第三天已经放出来的，卖完的重新查了一遍。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;blockquote&gt;
 &lt;p&gt;11-28 更新：LowEndTalk 闪购第一天已经放出来的都补上了购买链接和优惠码，卖完的标了出来；D4 Networks 的活动已经结束，删掉了。&lt;/p&gt;
@@ -37,7 +40,7 @@
 &lt;blockquote&gt;
 &lt;p&gt;11-21 更新：新增 AlexHost、PawnHoster、HostDZire、SurferCloud、Namecheap、Streamline-Servers、Leapswitch Networks 和 BGP Network；RackNerd 加了虚拟主机、分销主机和独服，DediRock、D4 Networks、ServerHost 有新套餐。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;h2 id=&quot;LowEndTalk-黑五闪购&quot;&gt;&lt;a href=&quot;#LowEndTalk-黑五闪购&quot; class=&quot;headerlink&quot; title=&quot;LowEndTalk 黑五闪购&quot;&gt;&lt;/a&gt;LowEndTalk 黑五闪购&lt;/h2&gt;&lt;p&gt;LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，四天一共 200 多个。第一天是北京时间 11-27 13:00 到 11-28 12:40，已经放出来的都列在下面，购买链接和优惠码是从活动帖里抄的。&lt;/p&gt;
+&lt;h2 id=&quot;LowEndTalk-黑五闪购&quot;&gt;&lt;a href=&quot;#LowEndTalk-黑五闪购&quot; class=&quot;headerlink&quot; title=&quot;LowEndTalk 黑五闪购&quot;&gt;&lt;/a&gt;LowEndTalk 黑五闪购&lt;/h2&gt;&lt;p&gt;LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，四天一共 200 多个。每天从北京时间 13:00 开始，到第二天中午结束，已经放出来的按天列在下面，购买链接和优惠码是从活动帖里抄的。&lt;/p&gt;
 &lt;h3 id=&quot;第一天：VPS&quot;&gt;&lt;a href=&quot;#第一天：VPS&quot; class=&quot;headerlink&quot; title=&quot;第一天：VPS&quot;&gt;&lt;/a&gt;第一天：VPS&lt;/h3&gt;&lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -53,7 +56,7 @@
 &lt;td align=&quot;center&quot;&gt;Prepaid-Host&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;4C/8G/180GB NVMe，10TB 流量，€58.80/年；6C/10G €6.39/月，6C/16G €7.99/月，德国法兰克福&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;-&lt;/td&gt;
-&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://prepaid-host.com/en/aktion/bf-8&quot;&gt;8G&lt;/a&gt; &lt;a href=&quot;https://prepaid-host.com/en/aktion/bf-10&quot;&gt;10G&lt;/a&gt; &lt;a href=&quot;https://prepaid-host.com/en/aktion/flash-16&quot;&gt;16G&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://prepaid-host.com/en/aktion/bf-8&quot;&gt;8G&lt;/a&gt; &lt;a href=&quot;https://prepaid-host.com/en/aktion/bf-10&quot;&gt;10G&lt;/a&gt; &lt;a href=&quot;https://prepaid-host.com/en/aktion/flash-16&quot;&gt;16G&lt;/a&gt;（都已售罄）&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td align=&quot;center&quot;&gt;11-27 13:20&lt;/td&gt;
@@ -95,14 +98,14 @@
 &lt;td align=&quot;center&quot;&gt;CrownCloud&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;4C/8G/80GB SSD，4TB 流量（10Gbps），$70/年，阿姆斯特丹、迈阿密、洛杉矶&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;-&lt;/td&gt;
-&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/ams-8g-80g-epyc-10g-1s&quot;&gt;阿姆斯特丹&lt;/a&gt; &lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/mia-8g-80g-epyc-10g-1s&quot;&gt;迈阿密&lt;/a&gt; &lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/lax-8g-80g-epyc-10g-1s&quot;&gt;洛杉矶&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/ams-8g-80g-epyc-10g-1s&quot;&gt;阿姆斯特丹&lt;/a&gt; &lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/mia-8g-80g-epyc-10g-1s&quot;&gt;迈阿密&lt;/a&gt; &lt;a href=&quot;https://crowncloud.net/clients/index.php?rp=/store/specials/lax-8g-80g-epyc-10g-1s&quot;&gt;洛杉矶&lt;/a&gt;（洛杉矶已售罄）&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td align=&quot;center&quot;&gt;11-27 16:00&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;AspireHosting&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;2C/2G/30GB NVMe，2TB 流量，$20/年；6C/16G/200GB SSD，$99.95/年，迈阿密&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;-&lt;/td&gt;
-&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/diwnjiqwdnipqw&quot;&gt;2G&lt;/a&gt; &lt;a href=&quot;https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/wkndipqwdniqndq&quot;&gt;16G&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/diwnjiqwdnipqw&quot;&gt;2G&lt;/a&gt; &lt;a href=&quot;https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/wkndipqwdniqndq&quot;&gt;16G&lt;/a&gt;（都已售罄）&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td align=&quot;center&quot;&gt;11-27 17:00&lt;/td&gt;
@@ -172,7 +175,7 @@
 &lt;td align=&quot;center&quot;&gt;VPSNerds&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;1C/1G/25GB SSD，7TB 流量，$7/年，美国、欧洲、亚洲，限 5 台&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;&lt;code&gt;CYQ10CYM42&lt;/code&gt;&lt;/td&gt;
-&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter-yearly-deal&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter-yearly-deal&quot;&gt;购买&lt;/a&gt;（已售罄）&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td align=&quot;center&quot;&gt;11-28 00:00&lt;/td&gt;
@@ -314,8 +317,70 @@
 &lt;td align=&quot;center&quot;&gt;&lt;code&gt;LETBF-77121&lt;/code&gt;&lt;/td&gt;
 &lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://ca.hostgnome.com/index.php/store/special-offers/bf-2026-2&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3 id=&quot;第一天：独服和托管&quot;&gt;&lt;a href=&quot;#第一天：独服和托管&quot; class=&quot;headerlink&quot; title=&quot;第一天：独服和托管&quot;&gt;&lt;/a&gt;第一天：独服和托管&lt;/h3&gt;</summary>
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 08:20&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;Linveo&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C Ryzen 9950X/1G/25GB NVMe，2TB 流量，$7/年，俄亥俄、得克萨斯，限 5 台&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;code&gt;LETBFAMD2026&lt;/code&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://billing.linveo.com/order/main/packages/black-friday-specials/?group_id=16&quot;&gt;购买&lt;/a&gt;（已售罄）&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 08:40&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;D4 Networks&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C/1G/20GB NVMe，首年 2TB 流量，$16/年，纽约、达拉斯、阿姆斯特丹；没抢到的话 5G $69/年、7G $89/年到 11-30&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1G 用 &lt;code&gt;LWBAO6FFAQ&lt;/code&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://my.d4networks.com/index.php?rp=/store/let-special/new-york-kvm-1-gb-flash-deal&quot;&gt;纽约&lt;/a&gt; &lt;a href=&quot;https://my.d4networks.com/index.php?rp=/store/let-special/dallas-kvm-1-gb-flash-deal&quot;&gt;达拉斯&lt;/a&gt; &lt;a href=&quot;https://my.d4networks.com/index.php?rp=/store/let-special/amsterdam-kvm-1-gb-flash-deal&quot;&gt;阿姆斯特丹&lt;/a&gt;（阿姆斯特丹已售罄）&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 09:00&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;Servury&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;匿名 VPS 一次性 5 折，1C/2G/25GB NVMe，2TB 流量（10Gbps），$2.49/月起，加拿大，限 10 个，到期按原价续费&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;code&gt;BFLETMEGA&lt;/code&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://servury.com/servers/&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 09:40&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;Servitro&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C EPYC/4G/25GB SSD，1TB 流量（10Gbps），$16/年，德国法兰克福，限 25 台，每人 1 台，只有年付&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;code&gt;BF26FAT32&lt;/code&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://my.servitro.com/store/virtual-servers/virtual-1&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 10:40&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;CentrixNodes&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C/1G/10GB SSD，不限流量，$10/年；2G/25GB $20/年，Buffalo，各限 20 台&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;-&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://centrixnodes.net/let-deals&quot;&gt;活动页&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 11:20&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;Host.al&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C/1G/10GB，80Mbps，€11.99/年，阿尔巴尼亚地拉那，只限新用户年付；前 10 单按这个价续费，之后的续费 €35.40/年&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;code&gt;HOSTALBF26&lt;/code&gt;（链接已带）&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://my.host.al/cart.php?a=add&amp;pid=129&amp;billingcycle=annually&amp;promocode=HOSTALBF26&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 11:40&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;PawnHoster&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C/2G/10GB NVMe，不限流量，首年 $59；2C/4G/50GB 首年 $79；4C/8G/100GB 首年 $114，欧洲，各限 5 台&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;2G &lt;code&gt;BLACKFRIDAY30&lt;/code&gt;，4G &lt;code&gt;BLACKFRIDAY40&lt;/code&gt;，8G &lt;code&gt;BLACKFRIDAY50&lt;/code&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://pawnhoster.com/store/vps-hosting/kvm-s?billingcycle=annually&quot;&gt;2G&lt;/a&gt; &lt;a href=&quot;https://pawnhoster.com/store/vps-hosting/kvm-m?billingcycle=annually&quot;&gt;4G&lt;/a&gt; &lt;a href=&quot;https://pawnhoster.com/store/vps-hosting/kvm-l?billingcycle=annually&quot;&gt;8G&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 12:00&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;C-Servers&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;1C/1G/20GB NVMe，2TB 流量，$7/年，芬兰、德国、英国、荷兰随机分配，CPU 和 IPv4 类型（独立或 NAT）也随机，不退款，限 19 台&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;-&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://web.c-servers.co.uk/order-steps/server/218&quot;&gt;购买&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot;&gt;11-28 12:20&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;Limitless Hosting&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;2C/2G/20GB SSD，500GB 流量，$24/年（限 3 台）；3C/4G $50.40/年；4C/8G $75/年；6C/12G $96/年（各限 1 到 2 台），芝加哥&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;链接已带&lt;/td&gt;
+&lt;td align=&quot;center&quot;&gt;&lt;a href=&quot;https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=2HXBHAQ2RTZ5&amp;group_id=46&amp;pricing_id=371&quot;&gt;2G&lt;/a&gt; &lt;a href=&quot;https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=KNWVTBNY65MZ&amp;group_id=46&amp;pricing_id=375&quot;&gt;4G&lt;/a&gt; &lt;a href=&quot;https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=8SCJVYS2UCMH&amp;group_id=46&amp;pricing_id=379&quot;&gt;8G&lt;/a&gt; &lt;a href=&quot;https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=7RYKBMRUS58M&amp;group_id=46&amp;pricing_id=383&quot;&gt;12G&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</summary>
     
     
     
@@ -380,7 +445,7 @@
     <link href="https://ednovas.xyz/2026/11/18/ai-writing-humanizer-vs-distill/"/>
     <id>https://ednovas.xyz/2026/11/18/ai-writing-humanizer-vs-distill/</id>
     <published>2026-11-18T16:00:00.000Z</published>
-    <updated>2026-11-28T01:22:50.340Z</updated>
+    <updated>2026-11-29T21:19:48.162Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -454,13 +519,13 @@
     <link href="https://ednovas.xyz/2026/10/30/mondoze-mac-mini/"/>
     <id>https://ednovas.xyz/2026/10/30/mondoze-mac-mini/</id>
     <published>2026-10-30T20:00:00.000Z</published>
-    <updated>2026-11-28T01:22:50.347Z</updated>
+    <updated>2026-11-29T21:19:48.172Z</updated>
     
     
     <summary type="html">&lt;p&gt;本文为商家投稿。&lt;/p&gt;
 &lt;h1 id=&quot;Mondoze-独享-Mac-mini-M4，马来西亚静态机房-IP，10-核-CPU，10-核-GPU，16GB-内存，256GB-存储，不限流量&quot;&gt;&lt;a href=&quot;#Mondoze-独享-Mac-mini-M4，马来西亚静态机房-IP，10-核-CPU，10-核-GPU，16GB-内存，256GB-存储，不限流量&quot; class=&quot;headerlink&quot; title=&quot;Mondoze 独享 Mac mini M4，马来西亚静态机房 IP，10 核 CPU，10 核 GPU，16GB 内存，256GB 存储，不限流量&quot;&gt;&lt;/a&gt;Mondoze 独享 Mac mini M4，马来西亚静态机房 IP，10 核 CPU，10 核 GPU，16GB 内存，256GB 存储，不限流量&lt;/h1&gt;&lt;p&gt;Mondoze BX 系列高性价比独立服务器与 MX 系列 Mac mini M4、Mac mini M5 Pro、Mac mini M6 以及 Mac Studio M5 Max / M5 Ultra 满足不同业务和技术需求。两大系列都提供 99.9% SLA 服务等级保障及 7×24 全天候技术支持。&lt;/p&gt;
 &lt;p&gt;BX 系列适合网站部署、数据库管理、业务系统运行及开发测试；MX 系列 Mac mini M4 提供真实 Mac mini M4，非虚拟环境，适合 iOS 应用开发、Xcode 编译、软件测试及 AI 项目开发。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-mac-mini-m4.png&quot; alt=&quot;mondoze&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-mac-mini-m4.png&quot; alt=&quot;mondoze&quot;&gt;&lt;/p&gt;
 &lt;p&gt;官方网站：&lt;a href=&quot;https://www.mondoze.com/&quot;&gt;https://www.mondoze.com/&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&quot;BX-系列高性价比独立服务器&quot;&gt;&lt;a href=&quot;#BX-系列高性价比独立服务器&quot; class=&quot;headerlink&quot; title=&quot;BX 系列高性价比独立服务器&quot;&gt;&lt;/a&gt;BX 系列高性价比独立服务器&lt;/h2&gt;&lt;ul&gt;
@@ -535,14 +600,14 @@
     <link href="https://ednovas.xyz/2026/09/30/mondoze/"/>
     <id>https://ednovas.xyz/2026/09/30/mondoze/</id>
     <published>2026-09-30T21:00:00.000Z</published>
-    <updated>2026-11-28T01:22:50.347Z</updated>
+    <updated>2026-11-29T21:19:48.172Z</updated>
     
     
     <summary type="html">&lt;p&gt;本文为商家投稿。&lt;/p&gt;
 &lt;h1 id=&quot;Mondoze：马来西亚-Linux-Windows-VPS，原生-IP，不限制端口，不限流量，2-核-2GB-60GB-SSD，年付低至-8-33-月&quot;&gt;&lt;a href=&quot;#Mondoze：马来西亚-Linux-Windows-VPS，原生-IP，不限制端口，不限流量，2-核-2GB-60GB-SSD，年付低至-8-33-月&quot; class=&quot;headerlink&quot; title=&quot;Mondoze：马来西亚 Linux / Windows VPS，原生 IP，不限制端口，不限流量，2 核 2GB/60GB SSD，年付低至 $8.33/月&quot;&gt;&lt;/a&gt;Mondoze：马来西亚 Linux / Windows VPS，原生 IP，不限制端口，不限流量，2 核 2GB/60GB SSD，年付低至 $8.33/月&lt;/h1&gt;&lt;p&gt;Mondoze 的 Linux VPS 和 Windows VPS 部署在马来西亚本地机房，使用马来西亚原生 IP，基于 KVM 虚拟化，流量不限。&lt;/p&gt;
 &lt;p&gt;端口方面，常规的 TCP/UDP 端口不会主动封锁，网站、API、游戏服务器、远程桌面这些常见用途都能部署。Windows VPS 自带图形界面，需要远程桌面管理的业务会方便不少。&lt;/p&gt;
 &lt;p&gt;入门的 2 GB VPS 套餐配备 2 核 CPU、60 GB SSD 磁盘及不限流量，年付 $8.33/月起。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze.png&quot; alt=&quot;mondoze&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze.png&quot; alt=&quot;mondoze&quot;&gt;&lt;/p&gt;
 &lt;p&gt;官方网站：&lt;a href=&quot;https://www.mondoze.com/&quot;&gt;https://www.mondoze.com/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;支付方式：加密货币、信用卡及 PayPal&lt;/p&gt;
 &lt;hr&gt;
@@ -566,7 +631,7 @@
     <link href="https://ednovas.xyz/2026/06/12/casbay/"/>
     <id>https://ednovas.xyz/2026/06/12/casbay/</id>
     <published>2026-06-12T22:00:00.000Z</published>
-    <updated>2026-11-28T01:22:50.341Z</updated>
+    <updated>2026-11-29T21:19:48.164Z</updated>
     
     
     <summary type="html">&lt;p&gt;本文为商家投稿。&lt;/p&gt;
@@ -574,7 +639,7 @@
 &lt;p&gt;在产品线方面，Casbay 提供覆盖多种操作系统的云服务器方案，包括 &lt;strong&gt;Mac Mini M4 云服务器&lt;/strong&gt;、&lt;strong&gt;Linux 云服务器&lt;/strong&gt;、&lt;strong&gt;Windows 云服务器&lt;/strong&gt;，以及面向高性能需求的&lt;strong&gt;高级云服务器&lt;/strong&gt;和&lt;strong&gt;独立服务器&lt;/strong&gt;解决方案。所有 VPS 方案均提供共享带宽与不限流量配置，同时附带 IPv4 及马来西亚本地原生 IP 资源。&lt;/p&gt;
 &lt;p&gt;在价格方面，目前基础 Linux VPS 方案月付价格约为 $24.59 起步，若选择季度、年度或更长期限付款，通常可享受更低的平均成本。用户可根据业务需求灵活选择 Linux 或 Windows 操作系统，兼顾多样化应用场景。&lt;/p&gt;
 &lt;p&gt;Casbay 承诺 99.9% 在线率保证，并提供 24/7 全天候客户支持服务。平台与全球超过 2,000 家 ISP 建立互联，网络质量在亚太地区表现较为突出。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/casbay.png&quot; alt=&quot;casbay&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/casbay.png&quot; alt=&quot;casbay&quot;&gt;&lt;/p&gt;
 &lt;p&gt;官方网站：&lt;a href=&quot;https://www.casbay.com/&quot;&gt;https://www.casbay.com/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;支付方式：信用卡、PayPal 以及加密货币（Bitcoin / Ethereum）&lt;/p&gt;
 &lt;hr&gt;</summary>
@@ -624,7 +689,7 @@
     <link href="https://ednovas.xyz/2026/03/10/cloudflare-pages-deploy-domain-guide/"/>
     <id>https://ednovas.xyz/2026/03/10/cloudflare-pages-deploy-domain-guide/</id>
     <published>2026-03-10T16:19:00.000Z</published>
-    <updated>2026-11-28T01:22:50.342Z</updated>
+    <updated>2026-11-29T21:19:48.165Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -658,7 +723,7 @@
     <link href="https://ednovas.xyz/2026/03/05/prompt-engineering-guide/"/>
     <id>https://ednovas.xyz/2026/03/05/prompt-engineering-guide/</id>
     <published>2026-03-05T14:48:00.000Z</published>
-    <updated>2026-11-28T01:22:50.349Z</updated>
+    <updated>2026-11-29T21:19:48.174Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -694,7 +759,7 @@
     <link href="https://ednovas.xyz/2026/03/05/cloudflare-workers-kv-monitor/"/>
     <id>https://ednovas.xyz/2026/03/05/cloudflare-workers-kv-monitor/</id>
     <published>2026-03-05T14:39:00.000Z</published>
-    <updated>2026-11-28T01:22:50.342Z</updated>
+    <updated>2026-11-29T21:19:48.165Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -729,7 +794,7 @@
     <link href="https://ednovas.xyz/2026/03/05/hexo-github-actions-deploy/"/>
     <id>https://ednovas.xyz/2026/03/05/hexo-github-actions-deploy/</id>
     <published>2026-03-05T14:23:00.000Z</published>
-    <updated>2026-11-28T01:22:50.346Z</updated>
+    <updated>2026-11-29T21:19:48.170Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -763,7 +828,7 @@
     <link href="https://ednovas.xyz/2026/03/05/dgxspark-ollama-openwebui-comfyui/"/>
     <id>https://ednovas.xyz/2026/03/05/dgxspark-ollama-openwebui-comfyui/</id>
     <published>2026-03-05T13:29:00.000Z</published>
-    <updated>2026-11-28T01:22:50.343Z</updated>
+    <updated>2026-11-29T21:19:48.166Z</updated>
     
     
     <summary type="html">&lt;p&gt;注： 本文由AI生成，ednovas编辑并审核发布。&lt;/p&gt;
@@ -773,7 +838,7 @@
 &lt;h2 id=&quot;最终效果&quot;&gt;&lt;a href=&quot;#最终效果&quot; class=&quot;headerlink&quot; title=&quot;最终效果&quot;&gt;&lt;/a&gt;最终效果&lt;/h2&gt;&lt;p&gt;Open WebUI 是 ChatGPT 风格的 Web 聊天界面，可以切换多个模型（本地模型通过 Ollama 管理）。&lt;/p&gt;
 &lt;p&gt;ComfyUI 是节点式的 Stable Diffusion / FLUX 图像生成工作流引擎，这里作为 Open WebUI 的图像生成后端。&lt;/p&gt;
 &lt;p&gt;在 Open WebUI 的聊天里直接输入 Prompt，就会调用 ComfyUI 后端生成图片并显示出来。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Snipaste_2026-03-05_13-38-42.png&quot; alt=&quot;Open WebUI 聊天界面&quot;&gt;&lt;/p&gt;</summary>
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Snipaste_2026-03-05_13-38-42.png&quot; alt=&quot;Open WebUI 聊天界面&quot;&gt;&lt;/p&gt;</summary>
     
     
     
@@ -801,14 +866,14 @@
     <link href="https://ednovas.xyz/2026/02/13/blendhosting2026/"/>
     <id>https://ednovas.xyz/2026/02/13/blendhosting2026/</id>
     <published>2026-02-13T22:28:00.000Z</published>
-    <updated>2026-11-28T01:22:50.341Z</updated>
+    <updated>2026-11-29T21:19:48.163Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;Blend-Hosting：马来西亚动态住宅-VPS（Linux）低至-14-85-月&quot;&gt;&lt;a href=&quot;#Blend-Hosting：马来西亚动态住宅-VPS（Linux）低至-14-85-月&quot; class=&quot;headerlink&quot; title=&quot;Blend Hosting：马来西亚动态住宅 VPS（Linux）低至 $14.85/月&quot;&gt;&lt;/a&gt;Blend Hosting：马来西亚动态住宅 VPS（Linux）低至 $14.85/月&lt;/h1&gt;&lt;p&gt;Blend Hosting 是一家成立于 2005 年的海外服务器与云计算服务商，在 VPS 与服务器领域拥有 20 年以上的持续运营记录。相比偏向短期试用型的平台，Blend Hosting 的整体定位更偏向长期稳定运行与可持续使用的应用场景，目标用户群体也更明确。&lt;/p&gt;
 &lt;p&gt;Blend Hosting 是以高网络质量与 IP 类型为核心进行布局，其核心产品可分为四大类：动态住宅系列，通用VPS，专业应用VPS以及独立服务器。这些产品更适合对IP属性，线路稳定性以及可控性有要求的用户。&lt;/p&gt;
 &lt;p&gt;平台节点采用马来西亚原生住宅 IP，属于直接由当地 ISP 分配的真实住宅地址，相比常见的数据中心IP，在识别率与网络环境上更接近真实用户网络。当前动态住宅系列产品享有 “ 9 折优惠”，折算后的成本约 $14.85/月，在同类长期住宅 IP 方案中属于成本与可用性较为平衡的选择。&lt;/p&gt;
 &lt;p&gt;使用层面，我们所有套餐提供不限流量配置，适合需要常驻运行、持续连接或长期部署的应用环境，减少了因流量限制带来的额外管理成本。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/blendhosting2026.png&quot; alt=&quot;blendhosting&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/blendhosting2026.png&quot; alt=&quot;blendhosting&quot;&gt;&lt;/p&gt;
 &lt;p&gt;官方网站：&lt;a href=&quot;https://www.blendhosting.com/&quot;&gt;https://www.blendhosting.com/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;支付方式：加密货币，信用卡及PayPal&lt;/p&gt;
 &lt;h2 id=&quot;动态住宅ISP套餐&quot;&gt;&lt;a href=&quot;#动态住宅ISP套餐&quot; class=&quot;headerlink&quot; title=&quot;动态住宅ISP套餐&quot;&gt;&lt;/a&gt;动态住宅ISP套餐&lt;/h2&gt;&lt;h4 id=&quot;测试IP-42-190-66-138-用于动态住宅ISP套餐而已）&quot;&gt;&lt;a href=&quot;#测试IP-42-190-66-138-用于动态住宅ISP套餐而已）&quot; class=&quot;headerlink&quot; title=&quot;测试IP: 42.190.66.138 (用于动态住宅ISP套餐而已）&quot;&gt;&lt;/a&gt;测试IP: 42.190.66.138 (用于动态住宅ISP套餐而已）&lt;/h4&gt;</summary>
@@ -829,7 +894,7 @@
     <link href="https://ednovas.xyz/2026/01/27/servergigabit/"/>
     <id>https://ednovas.xyz/2026/01/27/servergigabit/</id>
     <published>2026-01-27T20:38:00.000Z</published>
-    <updated>2026-11-28T01:22:50.351Z</updated>
+    <updated>2026-11-29T21:19:48.176Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;🚀-超大内存（128GB）马来西亚独立服务器限时优惠-cite-1&quot;&gt;&lt;a href=&quot;#🚀-超大内存（128GB）马来西亚独立服务器限时优惠-cite-1&quot; class=&quot;headerlink&quot; title=&quot;🚀 超大内存（128GB）马来西亚独立服务器限时优惠 [cite: 1]&quot;&gt;&lt;/a&gt;🚀 超大内存（128GB）马来西亚独立服务器限时优惠 [cite: 1]&lt;/h1&gt;&lt;p&gt;本款 &lt;strong&gt;Deluxe Dedicated Server (MY) v2&lt;/strong&gt; 部署于马来西亚数据中心，采用企业级硬件配置，专为高并发、高性能及长期稳定运行的业务场景而设计 [cite: 3]。&lt;/p&gt;
@@ -905,14 +970,14 @@
     <link href="https://ednovas.xyz/2025/12/31/vps-manager-pro/"/>
     <id>https://ednovas.xyz/2025/12/31/vps-manager-pro/</id>
     <published>2025-12-31T13:46:00.000Z</published>
-    <updated>2026-11-28T01:22:50.352Z</updated>
+    <updated>2026-11-29T21:19:48.178Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;Sample-Website-演示网站&quot;&gt;&lt;a href=&quot;#Sample-Website-演示网站&quot; class=&quot;headerlink&quot; title=&quot;Sample Website 演示网站&quot;&gt;&lt;/a&gt;Sample Website 演示网站&lt;/h1&gt;&lt;p&gt;&lt;a href=&quot;https://vps.ednovas.tech/&quot;&gt;https://vps.ednovas.tech&lt;/a&gt;&lt;/p&gt;
-&lt;img alt=&quot;Snipaste_2025-12-04_22-32-11&quot; src=&quot;https://github.com/user-attachments/assets/53cfb7b2-d51d-40d3-b63c-82b285f828c8&quot;&gt;
+&lt;img alt=&quot;Snipaste_2025-12-04_22-32-11&quot; src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://github.com/user-attachments/assets/53cfb7b2-d51d-40d3-b63c-82b285f828c8&quot;&gt;
 
-&lt;img alt=&quot;Snipaste_2025-12-04_22-30-24&quot; src=&quot;https://github.com/user-attachments/assets/67959879-2f62-45c7-ad11-0ea91e2220cf&quot;&gt;
-&lt;img alt=&quot;Snipaste_2025-12-04_22-31-45&quot; src=&quot;https://github.com/user-attachments/assets/e0f8725b-bf5d-46e1-9d2f-d35261e687a2&quot;&gt;
+&lt;img alt=&quot;Snipaste_2025-12-04_22-30-24&quot; src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://github.com/user-attachments/assets/67959879-2f62-45c7-ad11-0ea91e2220cf&quot;&gt;
+&lt;img alt=&quot;Snipaste_2025-12-04_22-31-45&quot; src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://github.com/user-attachments/assets/e0f8725b-bf5d-46e1-9d2f-d35261e687a2&quot;&gt;
 
 &lt;h1 id=&quot;VPS-Manager-Pro-Web-SSH-Terminal&quot;&gt;&lt;a href=&quot;#VPS-Manager-Pro-Web-SSH-Terminal&quot; class=&quot;headerlink&quot; title=&quot;VPS Manager Pro (Web SSH Terminal)&quot;&gt;&lt;/a&gt;VPS Manager Pro (Web SSH Terminal)&lt;/h1&gt;&lt;p&gt;&lt;a href=&quot;#english&quot;&gt;English&lt;/a&gt; | &lt;a href=&quot;#chinese&quot;&gt;中文说明&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;&amp;lt;a name=&amp;quot;english&amp;quot;&amp;gt;&amp;lt;/a&amp;gt;&lt;/code&gt;&lt;/p&gt;
@@ -940,12 +1005,12 @@
     <link href="https://ednovas.xyz/2025/12/31/dongguatv-enhanced/"/>
     <id>https://ednovas.xyz/2025/12/31/dongguatv-enhanced/</id>
     <published>2025-12-31T13:41:00.000Z</published>
-    <updated>2026-11-28T01:22:50.343Z</updated>
+    <updated>2026-11-29T21:19:48.166Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;E视界&quot;&gt;&lt;a href=&quot;#E视界&quot; class=&quot;headerlink&quot; title=&quot;E视界&quot;&gt;&lt;/a&gt;E视界&lt;/h1&gt;&lt;p&gt;影视聚合播放器：TMDb 提供资料，多个 Maccms 采集站提供播放源。Node.js + Express + Vue 3。&lt;/p&gt;
 &lt;h1 id=&quot;网站&quot;&gt;&lt;a href=&quot;#网站&quot; class=&quot;headerlink&quot; title=&quot;网站&quot;&gt;&lt;/a&gt;网站&lt;/h1&gt;&lt;p&gt;&lt;a href=&quot;https://e.show/&quot;&gt;https://e.show&lt;/a&gt;&lt;/p&gt;
-&lt;video controls playsinline preload=&quot;metadata&quot; poster=&quot;https://github.com/user-attachments/assets/15392a90-9078-45b6-828d-829402669950&quot; style=&quot;width:100%;max-width:100%;&quot;&gt;
+&lt;video controls playsinline preload=&quot;metadata&quot; poster=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-home.webp&quot; style=&quot;width:100%;max-width:100%;&quot;&gt;
   &lt;source src=&quot;https://github.com/user-attachments/assets/1a830e18-a358-4ad3-8b49-da554b206c3b&quot; type=&quot;video/mp4&quot;&gt;
 &lt;/video&gt;
 
@@ -953,12 +1018,9 @@
 
 
 &lt;p&gt;最早从 &lt;a href=&quot;https://github.com/Minerchu/dongguaTV&quot;&gt;Minerchu/dongguaTV&lt;/a&gt;（冬瓜TV）起步，现已整体重写，主要增加：两级去广告、按广告情况分组的线路、跳过片头片尾、弹幕与评论、刷短剧、直播、离线缓存、多用户同步、站长后台、TV 模式与 Android App。&lt;/p&gt;
-&lt;img width=&quot;2547&quot; height=&quot;1226&quot; alt=&quot;image&quot; src=&quot;https://github.com/user-attachments/assets/15392a90-9078-45b6-828d-829402669950&quot;&gt;
-
-&lt;img width=&quot;2547&quot; height=&quot;1227&quot; alt=&quot;image&quot; src=&quot;https://github.com/user-attachments/assets/d03543f5-34a4-414b-a131-62eda0af21b2&quot;&gt;
-
-&lt;img width=&quot;2547&quot; height=&quot;1229&quot; alt=&quot;image&quot; src=&quot;https://github.com/user-attachments/assets/e8bd4e14-dbd2-4d49-a1fc-7979c1ca22a4&quot;&gt;
-
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-home.png&quot; alt=&quot;首页&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-search.png&quot; alt=&quot;搜索&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-player.png&quot; alt=&quot;播放页&quot;&gt;&lt;/p&gt;
 &lt;hr&gt;</summary>
     
     
@@ -985,11 +1047,11 @@
     <link href="https://ednovas.xyz/2024/04/25/gigabit/"/>
     <id>https://ednovas.xyz/2024/04/25/gigabit/</id>
     <published>2024-04-25T22:28:00.000Z</published>
-    <updated>2026-11-28T01:22:50.345Z</updated>
+    <updated>2026-11-29T21:19:48.169Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h1&gt;&lt;p&gt;Server Gigabit是一家马来西亚本土商家，主要就是提供马来西亚境内的服务器和网络解决方案，目前有2个数据中心：分别位于马来西亚吉隆坡的AIMS数据中心和位于马来西亚赛城的Bridge数据中心，Server Gigabit支持贝宝，加密货币和信用卡，提供马来西亚原生IP。24/7全天候售后服务，中英文沟通，以及7天退款条例。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/gigabit1.png&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/gigabit1.png&quot;&gt;&lt;/p&gt;
 &lt;p&gt;Server Gigabit VPS默认是100M共享带宽，不限制流量使用，低延迟，架构(VIRTUAL TYPE)：KVM分为Linux VPS和Windows VPS两种，其中Linux VPS月付$11.59起，套餐整理如下：&lt;/p&gt;
 &lt;h2 id=&quot;Linux-VPS-Hosting&quot;&gt;&lt;a href=&quot;#Linux-VPS-Hosting&quot; class=&quot;headerlink&quot; title=&quot;Linux VPS Hosting&quot;&gt;&lt;/a&gt;Linux VPS Hosting&lt;/h2&gt;&lt;table&gt;
 &lt;thead&gt;
@@ -1101,13 +1163,13 @@
     <link href="https://ednovas.xyz/2023/12/14/blendhosting/"/>
     <id>https://ednovas.xyz/2023/12/14/blendhosting/</id>
     <published>2023-12-14T22:28:00.000Z</published>
-    <updated>2026-11-28T01:22:50.341Z</updated>
+    <updated>2026-11-29T21:19:48.163Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h1&gt;&lt;p&gt;Blend Hosting &lt;a href=&quot;https://www.blendhosting.com/&quot;&gt;https://www.blendhosting.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;一家成立于2005年的马来西亚托管服务商并提供了全天候的客户服务，以确保伺服器稳定的运行。Blend Hosting 的数据中心分别有位于吉隆坡的AIMS数据中心, 和位于赛城的 Bridge 数据中心。&lt;/p&gt;
 &lt;p&gt;Blend Hosting 的 VPS 分别有 Linux VPS 和 Windows VPS。 其中附有100Mbps带宽与不限量的数据传输，99%主机在线保证及长达15天的退款保证，且有免费的SSL证书。另外，Linux VPS每月最低仅需 $5.59 而 Windows VPS 每月最低仅需 $9.59。支持的付款方式有 Paypal 或加密货币及信用卡。&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/BlendHosting.jpg&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/img/pics/33063918.gif&quot; data-lazy-src=&quot;https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/BlendHosting.jpg&quot;&gt;&lt;/p&gt;
 &lt;h1 id=&quot;VPS套餐&quot;&gt;&lt;a href=&quot;#VPS套餐&quot; class=&quot;headerlink&quot; title=&quot;VPS套餐&quot;&gt;&lt;/a&gt;VPS套餐&lt;/h1&gt;&lt;h2 id=&quot;Linux&quot;&gt;&lt;a href=&quot;#Linux&quot; class=&quot;headerlink&quot; title=&quot;Linux&quot;&gt;&lt;/a&gt;Linux&lt;/h2&gt;&lt;p&gt;Linux VPS托管计划 &lt;a href=&quot;https://www.blendhosting.com/&quot;&gt;https://www.blendhosting.com/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;SSD VPS 1 &lt;/p&gt;
 &lt;p&gt;1GB 内存&lt;/p&gt;</summary>
