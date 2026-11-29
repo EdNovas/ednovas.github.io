@@ -13,6 +13,8 @@ cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Black_Friday_1200x62
 
 > 整理时间 2026-11-19，价格和库存以商家页面为准。
 
+> 11-30 更新：补上了 LowEndTalk 闪购第一天剩下的、第二天全部和第三天已经放出来的，卖完的重新查了一遍。
+
 > 11-28 更新：LowEndTalk 闪购第一天已经放出来的都补上了购买链接和优惠码，卖完的标了出来；D4 Networks 的活动已经结束，删掉了。
 
 > 11-27 更新：加了 LowEndTalk 黑五闪购第一天的时间表。
@@ -21,20 +23,20 @@ cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Black_Friday_1200x62
 
 ## LowEndTalk 黑五闪购
 
-LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，四天一共 200 多个。第一天是北京时间 11-27 13:00 到 11-28 12:40，已经放出来的都列在下面，购买链接和优惠码是从活动帖里抄的。
+LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，四天一共 200 多个。每天从北京时间 13:00 开始，到第二天中午结束，已经放出来的按天列在下面，购买链接和优惠码是从活动帖里抄的。
 
 ### 第一天：VPS
 
 | 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
 | :-: | :-: | :-: | :-: | :-: |
-| 11-27 13:00 | Prepaid-Host | 4C/8G/180GB NVMe，10TB 流量，€58.80/年；6C/10G €6.39/月，6C/16G €7.99/月，德国法兰克福 | - | [8G](https://prepaid-host.com/en/aktion/bf-8) [10G](https://prepaid-host.com/en/aktion/bf-10) [16G](https://prepaid-host.com/en/aktion/flash-16) |
+| 11-27 13:00 | Prepaid-Host | 4C/8G/180GB NVMe，10TB 流量，€58.80/年；6C/10G €6.39/月，6C/16G €7.99/月，德国法兰克福 | - | [8G](https://prepaid-host.com/en/aktion/bf-8) [10G](https://prepaid-host.com/en/aktion/bf-10) [16G](https://prepaid-host.com/en/aktion/flash-16)（都已售罄） |
 | 11-27 13:20 | TNAHosting | 1C/1G/2TB HDD，4TB 流量，$19/年，芝加哥，限 10 台 | `BF26FLASH2TB`（链接已带） | [购买](https://tnahosting.net/billing/cart.php?a=add&pid=121&promocode=BF26FLASH2TB) |
 | 11-27 14:00 | Cloudnium | 2C/2G/20GB SSD，1TB 流量，$0.79/月，达拉斯、西雅图、洛杉矶、芝加哥、多伦多 | `BFVPS` | [购买](https://portal.cloudnium.net/products/) |
 | 11-27 14:00 | OrangeVPS | 2G/20GB NVMe，1TB 流量（250Mbps），9 折后 $19.69/年起，新加坡、香港、东京、美国，限 50 台 | `LETGOODBF2026` | [购买](https://portal.orangevps.com/store/vps-budget/bf26-1)（已售罄） |
 | 11-27 14:20 | PureVoltage | 4C EPYC/16G/200GB NVMe，20TB 流量，$75/年，纽约、西雅图 | - | [纽约](https://my.purevoltage.com/?cmd=cart&action=add&id=185) [西雅图](https://my.purevoltage.com/?cmd=cart&action=add&id=232)（都已售罄） |
 | 11-27 15:00 | RAVNIX | 1C/1G/10GB，2TB 流量（250Mbps），$10/年，亚特兰大 | - | [购买](https://lbfmt26.ravnix.io/wtmvv8raty) |
-| 11-27 15:40 | CrownCloud | 4C/8G/80GB SSD，4TB 流量（10Gbps），$70/年，阿姆斯特丹、迈阿密、洛杉矶 | - | [阿姆斯特丹](https://crowncloud.net/clients/index.php?rp=/store/specials/ams-8g-80g-epyc-10g-1s) [迈阿密](https://crowncloud.net/clients/index.php?rp=/store/specials/mia-8g-80g-epyc-10g-1s) [洛杉矶](https://crowncloud.net/clients/index.php?rp=/store/specials/lax-8g-80g-epyc-10g-1s) |
-| 11-27 16:00 | AspireHosting | 2C/2G/30GB NVMe，2TB 流量，$20/年；6C/16G/200GB SSD，$99.95/年，迈阿密 | - | [2G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/diwnjiqwdnipqw) [16G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/wkndipqwdniqndq) |
+| 11-27 15:40 | CrownCloud | 4C/8G/80GB SSD，4TB 流量（10Gbps），$70/年，阿姆斯特丹、迈阿密、洛杉矶 | - | [阿姆斯特丹](https://crowncloud.net/clients/index.php?rp=/store/specials/ams-8g-80g-epyc-10g-1s) [迈阿密](https://crowncloud.net/clients/index.php?rp=/store/specials/mia-8g-80g-epyc-10g-1s) [洛杉矶](https://crowncloud.net/clients/index.php?rp=/store/specials/lax-8g-80g-epyc-10g-1s)（洛杉矶已售罄） |
+| 11-27 16:00 | AspireHosting | 2C/2G/30GB NVMe，2TB 流量，$20/年；6C/16G/200GB SSD，$99.95/年，迈阿密 | - | [2G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/diwnjiqwdnipqw) [16G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/wkndipqwdniqndq)（都已售罄） |
 | 11-27 17:00 | Mejiro Network | 1C/2G/20GB，6TB 流量，首年 $1.50/月（续费 $6/月），限 10 台；2C/4G 首年 $3/月（续费 $12/月），限 2 台，香港、新加坡 | 2G：`BF20262G-1sQ58PY1`、`BF20262G-4oI7x64h`；4G：`BF20264G-3mFm746R` | [香港 2G](https://billing.mejiro.io/store/hong-kong-standard-vps/hkg-std-sp-2g) [新加坡 2G](https://billing.mejiro.io/store/singapore-standard-vps/sin-std-sp-2g) [香港 4G](https://billing.mejiro.io/store/hong-kong-standard-vps/hkg-std-sp-4g) [新加坡 4G](https://billing.mejiro.io/store/singapore-standard-vps/sin-std-sp-4g) |
 | 11-27 18:00 | EnderHost | 2C/4G/40GB SSD，2TB 流量，年付 $30.60 起，纽约；Ryzen 9950X 1C/4G/80GB NVMe，年付 $50.18 起，多伦多、纽约、布鲁塞尔 | 预算款 `BFSpecial75`，Ryzen 款 `BFSpecial123`（都是年付） | [购买](https://enderhost.co/vps) |
 | 11-27 18:20 | LogicWeb | VPS 5 折，2C/4G/25GB NVMe，2TB 流量，$5/月，纽约、伦敦、法兰克福、新加坡、特拉维夫、东京，只限新用户 | `save50` | [购买](https://www.logicweb.com/vps-hosting/) |
@@ -44,7 +46,7 @@ LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，�
 | 11-27 21:20 | PomeloHost | 2C EPYC/8G/100GB NVMe，8TB 流量，$15/季（限 3 台）；16G $24/季（限 5 台）；32G $45/季（限 2 台），佛罗里达 | - | [8G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-1/&action=add&id=188&cycle=q) [16G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-1/&action=add&id=189&cycle=q) [32G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-1/&action=add&id=190&cycle=q) |
 | 11-27 21:40 | SmokyHosts | 2C/4G/40GB SSD，800GB 流量，$20.93/年，或 $53.67/三年，Buffalo、洛杉矶 | Buffalo `BF2026-NY`，洛杉矶 `BF2026-CA` | [购买](https://members.smokyhosts.com/cart.php?a=add&pid=151) |
 | 11-27 22:20 | Clouvider | 2C/4G/80GB NVMe，5TB 流量（10Gbps），£25/年，美国、英国、欧洲，限 5 台 | `LETBF26-4G7Q`（先选年付） | [购买](https://console.clouvider.co.uk/?cmd=cart&action=add&id=988) |
-| 11-27 22:40 | VPSNerds | 1C/1G/25GB SSD，7TB 流量，$7/年，美国、欧洲、亚洲，限 5 台 | `CYQ10CYM42` | [购买](https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter-yearly-deal) |
+| 11-27 22:40 | VPSNerds | 1C/1G/25GB SSD，7TB 流量，$7/年，美国、欧洲、亚洲，限 5 台 | `CYQ10CYM42` | [购买](https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter-yearly-deal)（已售罄） |
 | 11-28 00:00 | GreenWebPage | 2C EPYC/4G/60GB NVMe，2TB 流量，€29.50/年，凤凰城、法兰克福、伦敦、海牙、香港、东京，限 10 台 | `AMDKVM4G`，没抢到用 `BF2026` 年付 5 折 | [购买](https://www.greenwebpage.com/vpshosting.php) |
 | 11-28 00:40 | SKRIME | EPYC VPS 75 折，2C/8G/25GB NVMe，€6.74/月，荷兰，自动打折到 11-30 | - | [购买](https://skri.me/epyc) |
 | 11-28 00:40 | ReadyDedis | 1C EPYC/2G/30GB NVMe，3TB 流量，$7/年，新泽西、洛杉矶各 8 台，只限新用户 | `EUDN5VZU8E9Y` | [新泽西](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=261) [洛杉矶](https://service.readydedis.com/cart/nvme-cloud-vps-los-angeles/&action=add&id=262)（都已售罄） |
@@ -65,6 +67,15 @@ LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，�
 | 11-28 06:20 | MetroVPS | 1C/2G/25GB NVMe，500GB 流量，$4/月，孟加拉、新加坡 | `BF26`（链接已带） | [孟加拉](https://dash.metrovps.com/orders/category/vps?design=modern&pid=1&t=monthly&c=BF26) [新加坡](https://dash.metrovps.com/orders/category/vps?design=modern&pid=6&t=monthly&c=BF26) |
 | 11-28 06:40 | HandyHost | 4C/4G/40GB NVMe，不限流量，$30/年，盐湖城，限 4 台 | `BF2026-VPS1-A8F1` | [购买](https://handyhost.net/client/index.php?rp=/store/black-friday-2026/bf2026-vps1)（已售罄） |
 | 11-28 08:00 | HostGnome | 4C EPYC/8G/100GB NVMe，15TB 流量（10Gbps），$54.99/年，英国 Redditch | `LETBF-77121` | [购买](https://ca.hostgnome.com/index.php/store/special-offers/bf-2026-2) |
+| 11-28 08:20 | Linveo | 1C Ryzen 9950X/1G/25GB NVMe，2TB 流量，$7/年，俄亥俄、得克萨斯，限 5 台 | `LETBFAMD2026` | [购买](https://billing.linveo.com/order/main/packages/black-friday-specials/?group_id=16)（已售罄） |
+| 11-28 08:40 | D4 Networks | 1C/1G/20GB NVMe，首年 2TB 流量，$16/年，纽约、达拉斯、阿姆斯特丹；没抢到的话 5G $69/年、7G $89/年到 11-30 | 1G 用 `LWBAO6FFAQ` | [纽约](https://my.d4networks.com/index.php?rp=/store/let-special/new-york-kvm-1-gb-flash-deal) [达拉斯](https://my.d4networks.com/index.php?rp=/store/let-special/dallas-kvm-1-gb-flash-deal) [阿姆斯特丹](https://my.d4networks.com/index.php?rp=/store/let-special/amsterdam-kvm-1-gb-flash-deal)（阿姆斯特丹已售罄） |
+| 11-28 09:00 | Servury | 匿名 VPS 一次性 5 折，1C/2G/25GB NVMe，2TB 流量（10Gbps），$2.49/月起，加拿大，限 10 个，到期按原价续费 | `BFLETMEGA` | [购买](https://servury.com/servers/) |
+| 11-28 09:40 | Servitro | 1C EPYC/4G/25GB SSD，1TB 流量（10Gbps），$16/年，德国法兰克福，限 25 台，每人 1 台，只有年付 | `BF26FAT32` | [购买](https://my.servitro.com/store/virtual-servers/virtual-1) |
+| 11-28 10:40 | CentrixNodes | 1C/1G/10GB SSD，不限流量，$10/年；2G/25GB $20/年，Buffalo，各限 20 台 | - | [活动页](https://centrixnodes.net/let-deals) |
+| 11-28 11:20 | Host.al | 1C/1G/10GB，80Mbps，€11.99/年，阿尔巴尼亚地拉那，只限新用户年付；前 10 单按这个价续费，之后的续费 €35.40/年 | `HOSTALBF26`（链接已带） | [购买](https://my.host.al/cart.php?a=add&pid=129&billingcycle=annually&promocode=HOSTALBF26) |
+| 11-28 11:40 | PawnHoster | 1C/2G/10GB NVMe，不限流量，首年 $59；2C/4G/50GB 首年 $79；4C/8G/100GB 首年 $114，欧洲，各限 5 台 | 2G `BLACKFRIDAY30`，4G `BLACKFRIDAY40`，8G `BLACKFRIDAY50` | [2G](https://pawnhoster.com/store/vps-hosting/kvm-s?billingcycle=annually) [4G](https://pawnhoster.com/store/vps-hosting/kvm-m?billingcycle=annually) [8G](https://pawnhoster.com/store/vps-hosting/kvm-l?billingcycle=annually) |
+| 11-28 12:00 | C-Servers | 1C/1G/20GB NVMe，2TB 流量，$7/年，芬兰、德国、英国、荷兰随机分配，CPU 和 IPv4 类型（独立或 NAT）也随机，不退款，限 19 台 | - | [购买](https://web.c-servers.co.uk/order-steps/server/218) |
+| 11-28 12:20 | Limitless Hosting | 2C/2G/20GB SSD，500GB 流量，$24/年（限 3 台）；3C/4G $50.40/年；4C/8G $75/年；6C/12G $96/年（各限 1 到 2 台），芝加哥 | 链接已带 | [2G](https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=2HXBHAQ2RTZ5&group_id=46&pricing_id=371) [4G](https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=KNWVTBNY65MZ&group_id=46&pricing_id=375) [8G](https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=8SCJVYS2UCMH&group_id=46&pricing_id=379) [12G](https://my.limitlesshost.net/order/config/index/kvmvps-ssd/?coupon=7RYKBMRUS58M&group_id=46&pricing_id=383) |
 
 ### 第一天：独服和托管
 
@@ -76,6 +87,8 @@ LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，�
 | 11-27 23:00 | DartNode | 双路 E5-2650 v4/16G/250GB SSD，$99/年，休斯顿，限 10 台 | - | 一次性链接，看[活动帖](https://lowendtalk.com/discussion/comment/4957449#Comment_4957449) |
 | 11-28 01:40 | IonSwitch | 托管：4U 单机 $45/月（100TB 流量，10Gbps），42U 整柜 $799/月，美国爱达荷 | - | [4U](https://clients.ionswitch.com/cart.php?a=add&pid=114&billingcycle=monthly) [42U](https://clients.ionswitch.com/cart.php?a=add&pid=113&billingcycle=monthly) |
 | 11-28 07:00 | ShockHosting | E3-1270 v3/32G/2TB HDD 或 480GB SSD，10TB 流量，$199/年，全球 15 个以上机房（不含新加坡、东京） | `LETBF26DEDI`（选年付） | [购买](https://shockhosting.com/dedicated) |
+| 11-28 09:20 | Free Range Cloud | 托管一台树莓派，100Mbps 合理使用，$30/年 + $15 安装费，美国 Fremont | `RPIBF2026` | [购买](https://freerangecloud.com/products.php?category=1) |
+| 11-28 10:40 | CentrixNodes | E5-2640 v3/32G/1TB SSD，$40/月；E5-2697 v3/64G/1TB SSD，$60/月，Buffalo | - | [活动页](https://centrixnodes.net/let-deals) |
 
 ### 第一天：虚拟主机、存储和其他
 
@@ -90,31 +103,132 @@ LowEndTalk 从 11 月 27 日到 30 日每 20 到 40 分钟放出一个闪购，�
 | 11-27 20:20 | Enzonix | S3 兼容存储 6 折，250GB $0.90/月起，美东、美西、中欧，到 11-30 | `STORFRIDAY26` | [购买](https://my.enzonix.com/s/let-2026) |
 | 11-27 21:00 | ServersCamp | 充值送 50% 余额，罗马尼亚布加勒斯特，限 10 个账户 | `BF26-1-Y4MR` | [购买](https://console.serverscamp.com/) |
 | 11-27 21:00 | Dataforest | 新用户送 €50 云服务器额度，90 天内用完，限 50 个 | `LET-BF-2026` | [购买](https://cloud.dataforest.net/) |
-| 11-27 23:20 | Stored | 磁带归档存储，1TB $7/年，5TB $60/年，恢复最长要 12 小时，各限 5 个 | 1TB `STOREDHC4XG9C`，5TB `STOREDHP5W98F` | [1TB](https://stored.cloud/let/bf2026/1tb) [5TB](https://stored.cloud/let/bf2026/5tb) |
+| 11-27 23:20 | Stored | 磁带归档存储，1TB $7/年，5TB $60/年，恢复最长要 12 小时，各限 5 个 | 1TB `STOREDHC4XG9C`，5TB `STOREDHP5W98F` | [1TB](https://stored.cloud/let/bf2026/1tb) [5TB](https://stored.cloud/let/bf2026/5tb)（都已售罄） |
 | 11-27 23:40 | HyperHostSolutions | DirectAdmin 主机 3 折，5GB £5.40/年起，阿姆斯特丹、拉斯维加斯、伦敦、纽约、新加坡 | `LETBF70` | [购买](https://clients.hyperhostsolutions.com/campaign/black-friday-directadmin/WWfV6Kt6GXFG4a1VViFKy85otXxq6Y59XaCRZTrq) |
 | 11-28 02:20 | Pulsed Media | 10Gbps Seedbox，2TB €69.69/三年，4TB €69.69/年，1TB SSD 首年 €49.99，8TB €7.99/月，芬兰赫尔辛基 | 链接已带 | [2TB](https://pulsedmedia.com/clients/cart.php?a=add&pid=215&billingcycle=triennially&promocode=LETBF26-M10GS3Y-6969-X9CJ) [4TB](https://pulsedmedia.com/clients/cart.php?a=add&pid=216&billingcycle=annually&promocode=LETBF26-M10GM-6969-H9DW) [1TB SSD](https://pulsedmedia.com/clients/cart.php?a=add&pid=327&billingcycle=annually&promocode=LETBF26-SSD910-4999-MKS5) [8TB](https://pulsedmedia.com/clients/cart.php?a=add&pid=217&billingcycle=monthly&promocode=LETBF26-M10GL799-W2Z6) |
 | 11-28 02:40 | DataPasa | 新用户送 $5 VPS 额度，限 20 个 | `LETBF2026` | [注册](https://cloud.datapasa.com/register) |
 | 11-28 07:40 | NameBig | 邮箱 50 个，共 10GB，$7/年，欧洲，限 50 个 | `MBBF2026PEAK` | [购买](https://mailbig.net/client/order.php?step=2&product=17&paymentTerm=12) |
+| 11-28 10:00 | ServerCrate | Borg 或 Restic 备份存储，250GB 首年 $21（续费 $30/年），1TB 首年 $63（续费 $90/年），洛杉矶 | `LETBF26A` | [Borg 250G](https://portal.servercrate.net/register?plan=borg-250&billing=annual&from=let-bf26) [Borg 1T](https://portal.servercrate.net/register?plan=borg-1t&billing=annual&from=let-bf26) [Restic 250G](https://portal.servercrate.net/register?plan=starter&billing=annual&from=let-bf26) [Restic 1T](https://portal.servercrate.net/register?plan=standard&billing=annual&from=let-bf26) |
+| 11-28 10:20 | CubePath | 充值送 100% 余额（一次性），再送 3 个月 S3 存储，巴塞罗那、迈阿密、休斯顿 | 见活动页 | [活动页](https://cubepath.com/black-friday-2026-lowendtalk) |
+| 11-28 11:40 | PawnHoster | cPanel 主机 10GB $12/年，30GB $25/年，100GB $49/年；分销 100GB $99/年，欧洲，各限 10 个 | 10GB `BFPAWN12`，30GB `BFKNIGHT25`，100GB `BFKING49`，分销 `BFRESELLER99` | [10GB](https://pawnhoster.com/store/shared-hosting/pawn?billingcycle=annually) [30GB](https://pawnhoster.com/store/shared-hosting/knight?billingcycle=annually) [100GB](https://pawnhoster.com/store/shared-hosting/king?billingcycle=annually) [分销](https://pawnhoster.com/store/reseller-hosting/beginner?billingcycle=annually) |
+| 11-28 12:40 | WebHosting1st | DirectAdmin 主机首年 1 折，1GB 首年 $1（续费 $10/年），德国，限 100 个 | `LET2026BF` | [购买](https://www.webhosting1st.com/) |
 
-### 第一天还没放出来的
+### 第二天：VPS
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-28 13:00 | SmokyHosts | 4C/8G/80GB SSD，2TB 流量（回帖订单号翻到 4TB），$50.20/年或 $120.20/三年，Buffalo、洛杉矶（在订单备注里选），限 10 台 | - | [购买](https://members.smokyhosts.com/store/black-friday/5020-vps) |
+| 11-28 14:20 | Dewlance | 1C EPYC/4G/40GB NVMe，$62/年，美国，限 6 台 | `BF2026` | [购买](https://www.dewlance.com/client/cart.php?a=add&pid=190&billingcycle=annually) |
+| 11-28 15:40 | GulloHosting | KVM NAT，1C/512M/8GB，500GB 流量，20 个 NAT 端口，$6/年，加拿大、纽约、芝加哥、达拉斯、法国，优惠码到 11-30 | `BF-KVMNAT-6D-512M` | [购买](https://hosting.gullo.me/order/main/index/kvm-nat) |
+| 11-28 17:00 | xHosts | 存储 VPS，2C/2G/5TB HDD，2Gbps 不限流量，£12/月，英国 | - | [购买](https://my.xhosts.uk/?cmd=cart&action=add&id=911)（已售罄） |
+| 11-28 17:40 | InfoFractal | EPYC 74F3，1G/12GB NVMe 起，1.5Gbps，$4/月起；Xeon Platinum 8368，1G/10GB SSD 起，$3.20/月起，智利，终身 8 折（改配置就失效） | `LOWENDTALK2026` | [EPYC](https://infofractal.io/clients/store/cloud-vps/vps-epyc-74f3-linux) [Xeon](https://infofractal.io/clients/store/cloud-vps/vps-xeon-8368-linux) |
+| 11-28 18:20 | Arct Cloud | 1C EPYC/1G/15GB NVMe，出站 1TB（25Gbps，入站不计），首年 $9.99（续费 $32.68/年），伦敦，限 10 台，套餐选 cvm.pico | `PROMO-48HX-VC8H` | [购买](https://console.arct.cloud/) |
+| 11-28 20:30 | ReadyDedis | 2C EPYC/4G/80GB NVMe，5TB 流量，$15/年；4C/8G/160GB $25/年，新泽西、洛杉矶；E5-2690 v4 款 16G $49/年、32G $89/年、64G $169/年，新泽西，只限新用户 | 4G `QKS2Z2VC38WG`，8G `G6QFA4U4Y32K`，16G `VS85SW7H6J4L`，32G `CHQQ96R388KP`，64G `J3PRG2QFUW4P` | [4G 新泽西](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=259) [4G 洛杉矶](https://service.readydedis.com/cart/nvme-cloud-vps-los-angeles/&action=add&id=260) [8G 新泽西](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=275) [8G 洛杉矶](https://service.readydedis.com/cart/nvme-cloud-vps-los-angeles/&action=add&id=276) [16G](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=307) [32G](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=309) [64G](https://service.readydedis.com/cart/nvme-cloud-vps-new-jersey/&action=add&id=311) |
+| 11-28 21:40 | ColoCrossing | 1C/1G/20GB SSD，20TB 流量，$14.22/年；2C/2G/40GB $22.88/年，各限 100 台 | - | [1G](https://cloud.colocrossing.com/index.php?rp=/store/specials/black-friday-megathread-1gb-ram-vps-2026) [2G](https://cloud.colocrossing.com/index.php?rp=/store/specials/black-friday-megathread-2gb-ram-vps-2026) |
+| 11-28 22:20 | VenoCloud | 1C/1G DDR5/30GB NVMe，10Gbps 不限流量（合理使用），$25.27/年，德国法兰克福，限 10 台；没抢到用 `BLOWENDTALK30` 年付 7 折，1G $29.48/年起 | `LETFLASH40`（到 12-2） | [购买](https://venocloud.com/hub/order/cloud?location=1&plan=1&period=12) |
+| 11-29 00:20 | VPSPioneer | 2C/2G/25GB SSD，100Mbps 共享，$19.99/年，土耳其布尔萨，限 8 台，每人 1 台 | - | [购买](https://customer.vpspioneer.com/index.php?rp=/store/bare-metal-vps/tr-vps-2g-let-bf)（已售罄） |
+| 11-29 01:00 | Informaten | 2C/6G/300GB SSD，8TB 流量，€69/年；3C/8G/400GB €85/年；4C/12G/600GB €109/年；2C/6G/1TB €129/年，德国法兰克福，不含税，只有年付 | - | [购买](https://informaten.com/deal) |
+| 11-29 03:00 | Host.al | 1C/1G/10GB，80Mbps，€11.99/年，希腊塞萨洛尼基，只限新用户年付；前 10 单按这个价续费，之后的续费 €35.40/年 | `HOSTALBF26GR`（链接已带） | [购买](https://my.host.al/cart.php?a=add&pid=149&billingcycle=annually&promocode=HOSTALBF26GR) |
+| 11-29 03:00 | Packetra | 3C/3G/40GB，1Gbps 不限流量（约 15TB 合理使用），首年 €113.54（续费 €162.20/年），4G 首年 €163.52，7G 首年 €234.92，芬兰，到 12-4 | `BPJ9SVX7` | [购买](https://packetra.com/hosting/cloud-hosting) |
+| 11-29 03:40 | IonSwitch | 512M NAT/10GB NVMe，10TB 流量（10Gbps），$7/年；1G/25GB $15/年；2C/2G/50GB $25/年；2C/4G/100GB $35/年；4C/8G/200GB $79/年，美国爱达荷，至少按这个价续费一次 | 链接已带 | [512M](https://clients.ionswitch.com/cart.php?a=add&pid=104&billingcycle=annually&promocode=VPS05-7) [1G](https://clients.ionswitch.com/cart.php?a=add&pid=108&billingcycle=annually&promocode=VPS1-15) [2G](https://clients.ionswitch.com/cart.php?a=add&pid=107&billingcycle=annually&promocode=VPS2-25) [4G](https://clients.ionswitch.com/cart.php?a=add&pid=105&billingcycle=annually&promocode=VPS4-35) [8G](https://clients.ionswitch.com/cart.php?a=add&pid=106&billingcycle=annually&promocode=VPS8-79) |
+| 11-29 05:40 | IndoVirtue | 1G/10GB SSD，出站 2.5TB（10Gbps），$5/月或 $43/年，新加坡，限 100 台 | `LETBF2026` | [购买](https://billing.indovirtue.com/cart.php?a=add&pid=33) |
+| 11-29 07:00 | Clouvider | 4C/8G/160GB NVMe，10TB 流量（10Gbps），£49/年，美国、英国、欧洲，限 5 台，每人 1 台 | `LETBF26-8G5R`（先选年付） | [购买](https://console.clouvider.co.uk/?cmd=cart&action=add&id=989) |
+| 11-29 07:40 | RackGenius | 2C/4G/50GB SSD，3TB 流量，$4.38/月，美国密歇根，只限月付新单 | `RGLET35M26` | [购买](https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps) |
+| 11-29 08:20 | ST-Hosting | 2C EPYC/4G/50GB NVMe，6TB 流量，首年 €44（续费 €64.61/年，不含税），德国法兰克福，限 10 台 | `LET44` | [购买](https://cp.st-hosting.com/en/cart/addToCart/921?amount=12) |
+| 11-29 10:20 | GreenWebPage | 1C/4G/40GB SSD，2TB 流量，€28/年，纽约、洛杉矶、阿姆斯特丹、法兰克福、布加勒斯特、东京、香港、新加坡，限 10 台，每人 1 台 | `BF262GINTEL`，没抢到用 `BF2026` 年付 5 折 | [购买](https://www.greenwebpage.com/vpshosting.php) |
+| 11-29 11:40 | HostNamaste | 1C/1G/20GB SSD，2TB 流量，$9.99/年，洛杉矶、法国、多伦多，限 10 台 | - | [购买](https://www.hostnamaste.com/clients/cart.php?a=add&pid=674&carttpl=standard_cart)（已售罄） |
+| 11-29 12:20 | Private Hosting | 德国法兰克福 KVM，月付 65 折，年付 55 折，1C/2G/25GB NVMe €3.78/月或 €39.53/年起，每个码限 25 次 | 月付 `BW-LOW-VPS-M`，年付 `BW-LOW-VPS-Y`（链接已带） | [2G 月付](https://clientarea.private-hosting.eu/cart.php?a=add&pid=197&billingcycle=monthly&currency=1&promocode=BW-LOW-VPS-M) [2G 年付](https://clientarea.private-hosting.eu/cart.php?a=add&pid=197&billingcycle=annually&currency=1&promocode=BW-LOW-VPS-Y) [4G 年付](https://clientarea.private-hosting.eu/cart.php?a=add&pid=198&billingcycle=annually&currency=1&promocode=BW-LOW-VPS-Y) |
+
+### 第二天：独服
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-28 17:00 | xHosts | E3-1270 v5/v6，64G，2×500GB SSD 或 4×256GB SSD，1Gbps 不限流量，£28/月，英国 Maidenhead | - | [2×500GB](https://my.xhosts.uk/?cmd=cart&action=add&id=914) [4×256GB](https://my.xhosts.uk/?cmd=cart&action=add&id=912) |
+| 11-28 21:00 | Linveo | Ryzen 5 3500U/16G/4.5TB NVMe，2.5Gbps，$55/月，美国俄亥俄，限 2 台 | - | [购买](https://billing.linveo.com/order/main/packages/black-friday-specials/?group_id=16)（已售罄） |
+| 11-28 23:40 | AlexHost | M1 Mac mini，8G/256GB SSD，1Gbps，€11.88/月，摩尔多瓦，限 8 台，每人 1 台 | `MAC1188` | [购买](https://bill.alexhost.com/?cmd=module&module=111&cid=4576) |
+| 11-29 04:20 | ServerAstra | 现货独服前 12 个月打折：Ryzen 和 E5 6.7 折，E3 8 折，E3-1230 v2/32G/500GB SSD €59.99/月起，匈牙利布达佩斯 | Ryzen、E5 月付 `BF33DEDM`，E3 月付 `BF20E3M`（其他周期的码见活动帖） | [购买](https://serverastra.com/billing/cart.php?gid=1) |
+| 11-29 06:20 | HostSailor | HP DL20 G9，E3-1240 v5/8G/2TB HDD 或 120GB SSD，$72.95/月；HP DL120 G9，E5-2640 v3/16G/2×2TB HDD 或 2×512GB SSD，$78.71/月，100Mbps 不限流量，荷兰 | `BFCM20` | [购买](https://hostsailor.com/budget-dedicated) |
+
+### 第二天：虚拟主机、存储和其他
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-28 16:20 | NoamWeb | DirectAdmin 主机 7 折，5GB €7/年起，意大利，只限新用户，限 10 个 | `DB1S1UO2OAX5` | [购买](https://www.noamweb.eu/linux-hosting.php) |
+| 11-28 23:00 | Sivda | 虚拟主机 5GB $10.80/年，邮箱 15GB $11.99/年，前两年都是这个价，限 3 小时或 400 单；之后到 11-30 主机 $15.40/年、邮箱 $14.29/年 | `BLACKFRIDAY26`（链接已带） | [主机](https://my.sivda.com/order/starter/?price=8&coupon=BLACKFRIDAY26) [邮箱](https://my.sivda.com/order/startup-mail/?price=11&coupon=BLACKFRIDAY26) |
+| 11-29 01:40 | Stored | 磁带归档存储 2TB，$36/年，恢复最长要 12 小时，只限新用户，限 20 个 | `STORED867EHSB` | [购买](https://stored.cloud/let/bf2026/2tb) |
+| 11-29 02:20 | ServersCamp | 充值送 50% 余额，罗马尼亚布加勒斯特，限 10 个账户；没抢到用 `BF2026` 送 25%，到 11-30 | `BF26-2-7J5Q` | [购买](https://console.serverscamp.com/) |
+| 11-29 03:00 | Packetra | DirectAdmin 主机 2GB €31.92/年，5GB €48/年，10GB €80.72/年，芬兰，到 12-4 | `8TJGH2H8` | [购买](https://packetra.com/hosting/shared-hosting) |
+| 11-29 09:00 | NetDynamics24 | 备份存储 7 折，250GB $21/年起，欧洲、美国，只限新用户 | `LET30%` | [购买](https://netdynamics24.com/backup-services.php) |
+| 11-29 09:40 | VirexNode | cPanel 主机 10GB NVMe，25 个网站，£2.50/月，英国，不含邮箱，限 10 个 | `LETPRO`（链接已带） | [购买](https://virexnode.com/client/store/web-hosting/cpanel-professional?billingcycle=monthly&promocode=LETPRO) |
+
+### 第三天：VPS
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-29 13:30 | ST-Hosting | 4C/8G/100GB NVMe，20TB 流量，首年 €99（续费 €184.78/年，不含税），德国纽伦堡，限 10 台 | `LET99` | [购买](https://cp.st-hosting.com/en/cart/addToCart/826?amount=12) |
+| 11-29 15:00 | SoftShellWeb | 只有 IPv6 的 LXC，1G/15GB NVMe，750GB 流量，$5.95/年（限 20 台）；2G/30GB $9.95/年（限 10 台）；带 IPv4 的 2G $17.95/年（限 5 台），洛杉矶 | `LA-W1YLIZ13X7` | [1G](https://softshellweb.com/client/store/bf-2026-flash-sale/la-flash-1) [2G](https://softshellweb.com/client/store/bf-2026-flash-sale/la-flash-2) [2G IPv4](https://softshellweb.com/client/store/bf-2026-flash-sale/la-flash-ipv4)（都已售罄） |
+| 11-29 16:30 | FireVPS | 2C Ryzen 7950X/4G/50GB SSD，2TB 流量，$24.89/年，新泽西、洛杉矶，限 5 台 | `LETAJMMXY4SS`（到 12-1） | [购买](https://clients.firevps.net/store/let-bf-cm-2026/amd-ryzen-kvm-vps-4gb)（已售罄） |
+| 11-29 17:00 | D4 Networks | 1C/1G/200GB NVMe，2TB 流量（4Gbps），$45/年，达拉斯，限 5 台 | `SM3WVN4F5X` | [购买](https://my.d4networks.com/index.php?rp=/store/let-special/dallas-storage-200-flash-deal) |
+| 11-29 17:30 | Host.al | 1C/1G/10GB，80Mbps，€11.99/年，北马其顿斯科普里，只限新用户年付；前 10 单按这个价续费，之后的续费 €35.40/年 | `HOSTALBF26MK`（链接已带） | [购买](https://my.host.al/cart.php?a=add&pid=142&billingcycle=annually&promocode=HOSTALBF26MK) |
+| 11-29 19:00 | TNAHosting | 2C/4G/150GB（SSD 缓存），20TB 流量，$15/年，芝加哥，限 10 台 | `BF26FLASH4GB`（链接已带） | [购买](https://tnahosting.net/billing/cart.php?a=add&pid=112&promocode=BF26FLASH4GB&billingcycle=annually) |
+| 11-29 20:00 | HostSailor | 2C EPYC 9534/2G/50GB NVMe，2TB 流量，首年 $32.36（续费 $107.88/年）；4G 首年 $57.56；6G 首年 $82.76，荷兰 | `BFCMDEALS` | [购买](https://clients.hostsailor.com/modules/addons/promo_and_url_tracking/redirect.php?ref=bfcm26-70onetime-annual-letmegathread-nvme-slot2) |
+| 11-29 20:30 | AspireHosting | 3C/4G/50GB SSD，3TB 流量，$2.95/月或 $29.95/年；8C/32G/300GB，$19.95/月或 $199.95/年，迈阿密 | - | [4G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/dkqwpifiwfhpqifj) [32G](https://billing.aspirehosting.net/store/iwriijdksfkljfiejoildscm/wkndpiqwiqwfp) |
+| 11-29 21:00 | TonicVPS | 公开的黑五套餐首单再 95 折，4C EPYC/6G/100GB NVMe，25TB 流量（10Gbps），€65.54/年起，荷兰、德国、新加坡，开机后不退款 | `LETBF2026` | [荷兰](https://console.tonicvps.com/products/netherlands-vps/nl-01/checkout) [德国](https://console.tonicvps.com/products/germany-vps/de-01/checkout) [新加坡](https://console.tonicvps.com/products/singapore-vps/sg-01/checkout) |
+| 11-29 21:30 | GulloHosting | NAT VPS，1C/200M/20GB，2TB 流量，20 个 NAT 端口，首年 $1（续费不是这个价），加拿大 | - | [购买](https://hosting.gullo.me/order/main/packages/specials/?group_id=36)（已售罄） |
+| 11-29 21:30 | MAXKO Hosting | 4C/4G/50GB NVMe，100Mbps 不限流量，€93.48/年，波黑萨拉热窝，限 15 台 | `LET-BLACKFRIDAY` | [购买](https://www.maxko-hosting.com/services/vps/LET-BLACKFRIDAY) |
+| 11-29 22:00 | RAVNIX | 1C E5-2699 v4/2G/16GB，3TB 流量（250Mbps），$16/年，亚特兰大 | - | [购买](https://lbfmt26.ravnix.io/4ufsy3r93a) |
+| 11-29 22:30 | ServerHost | 1C/1G/25GB NVMe，3TB 流量，$13.99/年；2C/4G/100GB，不限流量，$37.99/年，美国，各限 100 台 | 链接已带 | [1G](https://vpshostingservice.co/order/ryzen-i9-linux/1-gb?billingcycle=annually&promocode=LETMEGA1GBRYZ) [4G](https://vpshostingservice.co/order/ryzen-i9-linux/4-gb-1?billingcycle=annually&promocode=LETMEGA4GBRYZ) |
+| 11-29 23:00 | PomeloHost | 2C EPYC/8G/100GB NVMe，8TB 流量，$15/季（限 3 台）；16G $24/季（限 5 台）；32G $45/季（限 2 台），佛罗里达；没抢到用 `LET40` 首期 6 折（只限新用户） | - | [8G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-2/&action=add&id=191&cycle=q) [16G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-2/&action=add&id=192&cycle=q) [32G](https://my.pomelohost.com/index.php?/cart/lowendtalk-bf-2/&action=add&id=193&cycle=q) |
+| 11-29 23:30 | GreenWebPage | 1C/2G/20GB SSD，1TB 流量，€15.90/年，纽约、洛杉矶、阿姆斯特丹、法兰克福、布加勒斯特、东京、香港、新加坡，限 10 台，每人 1 台 | `BFINTEL70` | [购买](https://www.greenwebpage.com/vpshosting.php) |
+| 11-30 00:30 | RackGenius | 1C 独享 Ryzen 7950X/2G DDR5/25GB NVMe，2TB 流量（10Gbps），$5.63/月，美国密歇根，只限月付新单 | `LET26RG35M` | [购买](https://my.rackgenius.com/store/premium-kvm-vps/2gb-premium-kvm-vps) |
+| 11-30 01:00 | ServerAstra | VM PLUS 前 12 个月 6.7 折，1C EPYC/2G/20GB NVMe，12TB 流量，€10.04/月起（之后 €14.99/月），匈牙利布达佩斯，限 25 台 | 月付 `BF33PLUSM`，年付 `BF33PLUS` | [购买](https://serverastra.com/cloud-plus) |
+| 11-30 02:00 | SMC Server Solutions | BGP VPS 5.3 折，免 BGP 费，2C/2G/20GB，2TB 流量，$1.65/月起，纽约、悉尼，限 30 个；没抢到用 `7PXW4BUTTP` 8 折 | `1KS9ON0GB3`（到 12-1） | [纽约](https://smcvps.com/nyc) [悉尼](https://smcvps.com/syd) |
+| 11-30 02:30 | CrownCloud | 2C/6G/60GB SSD，3TB 流量（10Gbps），$5/月、$25/半年或 $50/年，阿姆斯特丹、迈阿密、洛杉矶 | - | [阿姆斯特丹](https://crowncloud.net/clients/index.php?rp=/store/specials/ams-6g-60g-epyc-10g-1s) [迈阿密](https://crowncloud.net/clients/index.php?rp=/store/specials/mia-6g-60g-epyc-10g-1s) [洛杉矶](https://crowncloud.net/clients/index.php?rp=/store/specials/lax-6g-60g-epyc-10g-1s)（阿姆斯特丹已售罄） |
+| 11-30 03:00 | Clouvider | 8C/16G/350GB NVMe，10TB 流量（10Gbps），£99/年，美国、英国、欧洲，限 5 台，每人 1 台 | `LETBF26-16G9K`（先选年付） | [购买](https://console.clouvider.co.uk/?cmd=cart&action=add&id=991) |
+| 11-30 04:00 | VPSPioneer | 3C/4G/40GB SSD，100Mbps 共享，$34.99/年，土耳其布尔萨，限 5 台，每人 1 台 | - | [购买](https://customer.vpspioneer.com/index.php?rp=/store/bare-metal-vps/tr-vps-4g-let-bf) |
+
+### 第三天：独服
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-29 13:00 | DartNode | 双路 E5-2650 v4/16G/250GB SSD，$199/年，休斯顿，限 10 台 | - | 一次性链接，看[活动帖](https://lowendtalk.com/discussion/comment/4970728#Comment_4970728) |
+| 11-30 03:30 | HostNOC | 首月 9 折：E3-1240 v6/64G/2×500GB SSD，1Gbps 不限流量，带 Windows Server，阿姆斯特丹 $71.96；X5670/32G/1TB HDD，20TB 流量，美国 $94.46；E3-1245 v5/32G/2×2TB HDD，5TB 流量，新加坡 $98.96 | `CYBER10`（到 12-7） | [Windows 独服](https://www.hostnoc.com/windows-dedicated-servers/) [独服](https://www.hostnoc.com/dedicated-server-hosting/) |
+| 11-30 04:30 | ZappieHost | E3-1280 v5/32G/500GB SSD，15TB 流量，$29/月或 $299/年；Ryzen 9 5900X/128G/1TB NVMe，30TB 流量（10Gbps），$79/月；双路 EPYC 7601/128G/1TB NVMe，$89/月，新西兰奥克兰 | - | [E3](https://billing.zappiehost.com/index.php?rp=/store/black-friday-2026/e3-1280-v5) [Ryzen](https://billing.zappiehost.com/index.php?rp=/store/black-friday-2026/ryzen-9-5900x) [EPYC](https://billing.zappiehost.com/index.php?rp=/store/black-friday-2026/dual-epyc-7601) |
+
+### 第三天：虚拟主机、存储和其他
+
+| 北京时间 | 商家 | 内容 | 优惠码 | 购买 |
+| :-: | :-: | :-: | :-: | :-: |
+| 11-29 14:00 | HyperHostSolutions | 高可用主机 4 折，5GB £14.36/年起，到 12-5，不退款 | `LETBF60` | [购买](https://clients.hyperhostsolutions.com/campaign/black-friday-ha-hosting/DOe49qNKvMGX3uoOzt6Wz43pvLvLYG4rgbLe5H8o) |
+| 11-29 14:30 | Systemfreaks | S3 兼容存储 100GB，不限流量，$7.20/年起，欧洲、加拿大 | `LET2026BF`（链接已带） | [购买](https://manager.systemfreaks.com/order/config/index/S3-Compatible-Object-storage/?group_id=38&pricing_id=3741&coupon=LET2026BF) |
+| 11-29 15:30 | Pulsed Media | 存储盒 16TB €99.97/年，4TB €99.97/三年；4TB Seedbox €4.99/月；230GB SSD 缓存 €1.99/月，芬兰赫尔辛基 | 链接已带 | [16TB](https://pulsedmedia.com/clients/cart.php?a=add&pid=309&billingcycle=annually&promocode=LETBF26-STOR16Y-PEBJ) [4TB](https://pulsedmedia.com/clients/cart.php?a=add&pid=307&billingcycle=triennially&promocode=LETBF26-STOR4-R3XP) [Seedbox](https://pulsedmedia.com/clients/cart.php?a=add&pid=216&billingcycle=monthly&promocode=LETBF26-M10GM499-F6LN) [SSD 缓存](https://pulsedmedia.com/clients/cart.php?a=add&pid=323&billingcycle=monthly&promocode=LETBF26-CACHE199-YWMU) |
+| 11-29 18:00 | VisualWebTechnologies | DirectAdmin 分销 50GB，$19.99/年，美国、英国、加拿大、新加坡、德国；cPanel 分销 80GB，$44.99/年，美国 | DirectAdmin `RESELLER1999`，cPanel `RESELLER4499` | [DirectAdmin](https://my.visualwebtechnologies.com/order/config/index/bfcm2026/?group_id=48&pricing_id=700) [cPanel](https://my.visualwebtechnologies.com/order/config/index/bfcm2026/?group_id=48&pricing_id=701) |
+| 11-29 18:30 | Guhya | 域名注册和转入 9 折（一次性），.com 首年 $7.63 起，到 12-31 | `GUHYABFD` | [购买](https://manage.cloudean.com/checkdomain/domain-names/) |
+| 11-29 19:30 | EnderHost | 虚拟主机 25GB NVMe，25 个网站，$12/年，限 3 个；没抢到用 `BFWeb50` VIP 主机 5 折 | `BFSpecial12` | [购买](https://enderhost.co/web-hosting) |
+| 11-29 20:30 | VirexNode | cPanel 主机 25GB NVMe，不限网站，£4.50/月，英国，不含邮箱，限 10 个 | `LETENTERPRISE`（链接已带） | [购买](https://virexnode.com/client/store/web-hosting/cpanel-enterprise?billingcycle=monthly&promocode=LETENTERPRISE) |
+| 11-30 00:00 | Stored | 磁带归档存储 2TB，$36/年，恢复最长要 12 小时，只限新用户，限 20 个 | `STORED8BWR7C8` | [购买](https://stored.cloud/let/bf2026/2tb) |
+| 11-30 01:30 | Packetra | WordPress 主机 30GB，€175.84/年，瑞士、芬兰同价，到 12-4 | `MQYUSYB5` | [购买](https://packetra.com/hosting/wordpress-hosting) |
+
+### 第三天还没放出来的
 
 | 北京时间 | 商家 | 内容 |
 | :-: | :-: | :-: |
-| 11-28 09:00 | Servury | 2GB 匿名 VPS 一次性 5 折，$2.49/月起，加拿大 |
-| 11-28 09:40 | Servitro | 4GB EPYC KVM VPS，$16/年，德国法兰克福 |
-| 11-28 12:40 前 | Linveo | 1GB Ryzen VPS，$7/年，美国俄亥俄、得克萨斯 |
-| 11-28 12:40 前 | ServerCrate | 250GB 起 Borg/Restic 备份存储，首年 $21 起，美国加州 |
-| 11-28 12:40 前 | Host.al | 没提前公布 |
-| 11-28 12:40 前 | WebHosting1st | 没提前公布 |
+| 11-30 05:30 | GreenLeafWeb | .UA 域名 85 折，首年 $7.36 起 |
+| 11-30 12:30 前 | Dewlance | DirectAdmin 主机 4GB 起，$5/五年起 |
+| 11-30 12:30 前 | IonSwitch | 2G/1TB HDD，只有 IPv6（IPv4 可选），10Gbps，$35/年，美国爱达荷 |
+| 11-30 12:30 前 | KhanWebHost | 2G 起不限流量 KVM VPS，$5/月起，加拿大、印度、新加坡 |
+| 11-30 12:30 前 | ServerCrate | PBS 备份存储首年 $21 起；2G 不限流量 VPS 首年 $48，美国加州 |
+| 11-30 12:30 前 | Winserver | 2G 不限流量 Windows VPS，前两年 $118.80，日本大阪 |
+| 11-30 12:30 前 | Serverpoint | 没提前公布 |
 
 {% note info flat %}
-标了数量的大多放出来几分钟就没了，表里的“已售罄”是北京时间 11-28 早上 8 点查的，商家可能还会补货。
+标了数量的大多放出来几分钟就没了，表里的“已售罄”是北京时间 11-30 早上 6 点查的，商家可能还会补货；只写了部分机房的，是其他机房还有货。
 
 闪购很多不退款，有的价格只算第一期，下单前看清续费价格。
 
-软件授权、监控、DNS、GPU 租用这几个和 VPS 关系不大，没放进来，想看的去活动帖：https://lowendtalk.com/discussion/223930
+软件授权、监控、DNS、GPU 租用、游戏服务器、送额度这几类和 VPS 关系不大，或者早就领完了，没放进来，想看的去活动帖：https://lowendtalk.com/discussion/223930
 
-第二天北京时间 11-28 13:00 开始，时间表中午左右公布，到时候再更新。
+第四天北京时间 11-30 13:00 开始，一共 48 个以上，时间表中午左右公布，到时候再更新。
 {% endnote %}
 
 ## 美国 VPS
