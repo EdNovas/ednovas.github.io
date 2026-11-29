@@ -5,7 +5,7 @@ categories:
   - - VPS
 date: 2026-06-12 22:00:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/casbay.png
+cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/casbay.webp
 #highlight_shrink: true
 ---
 本文为商家投稿。

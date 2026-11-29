@@ -5,7 +5,7 @@ categories:
   - - 科学上网
 date: 2022-06-25 14:09:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/PASSWORD-ft-IMAGE.png
+cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/PASSWORD-ft-IMAGE.webp
 ---
 
 # GFW的原理

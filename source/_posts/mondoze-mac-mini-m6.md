@@ -6,7 +6,7 @@ categories:
 date: 2026-11-19 20:00:00
 updated: 2026-11-26 22:00:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-cyber-monday.png
+cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-cyber-monday.webp
 #highlight_shrink: true
 ---
 本文为商家投稿。

@@ -10,7 +10,7 @@ tags:
   - Node.js
 categories:
   - 网站
-cover: https://github.com/user-attachments/assets/15392a90-9078-45b6-828d-829402669950
+cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-home.webp
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
 sticky: 6
 ---
@@ -27,7 +27,7 @@ sticky: 6
 
 https://e.show
 
-<video controls playsinline preload="metadata" poster="https://github.com/user-attachments/assets/15392a90-9078-45b6-828d-829402669950" style="width:100%;max-width:100%;">
+<video controls playsinline preload="metadata" poster="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-home.webp" style="width:100%;max-width:100%;">
   <source src="https://github.com/user-attachments/assets/1a830e18-a358-4ad3-8b49-da554b206c3b" type="video/mp4">
 </video>
 
@@ -37,11 +37,11 @@ https://e.show
 最早从 [Minerchu/dongguaTV](https://github.com/Minerchu/dongguaTV)（冬瓜TV）起步，现已整体重写，主要增加：两级去广告、按广告情况分组的线路、跳过片头片尾、弹幕与评论、刷短剧、直播、离线缓存、多用户同步、站长后台、TV 模式与 Android App。
 
 
-<img width="2547" height="1226" alt="image" src="https://github.com/user-attachments/assets/15392a90-9078-45b6-828d-829402669950" />
+![首页](https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-home.png)
 
-<img width="2547" height="1227" alt="image" src="https://github.com/user-attachments/assets/d03543f5-34a4-414b-a131-62eda0af21b2" />
+![搜索](https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-search.png)
 
-<img width="2547" height="1229" alt="image" src="https://github.com/user-attachments/assets/e8bd4e14-dbd2-4d49-a1fc-7979c1ca22a4" />
+![播放页](https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/eshow-player.png)
 
 ---
 

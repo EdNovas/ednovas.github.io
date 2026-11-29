@@ -5,7 +5,7 @@ categories:
   - - VPS
 date: 2026-01-27 20:38:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/servergigabit.png
+cover: https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/servergigabit.webp
 #highlight_shrink: true
 ---
 
