@@ -1,4 +1,4 @@
-@import url(hexo-config('CDN.swiper_css'))
+// swiper.min.css 改在 head.pug 里（只在首页）异步加载，不再从这里 @import 阻塞全站渲染
 if hexo-config('css_prefix')
   @import 'nib'
 

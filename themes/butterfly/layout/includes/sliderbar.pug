@@ -3,8 +3,8 @@
     if site.data.slider
       each i in site.data.slider
         .blog-slider__item.swiper-slide(style='width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;')
-          a.blog-slider__img(href=url_for(i.link)  alt='')|
-            img(width='48' height='48' src=url_for(i.cover) onerror=`this.onerror=null;this.src='` + url_for(theme.error_img.post_page) + `'`, alt='')
+          a.blog-slider__img(href=url_for(i.link) aria-label=i.title)|
+            img(width='48' height='48' src=url_for(i.cover) decoding='async' onerror=`this.onerror=null;this.src='` + url_for(theme.error_img.post_page) + `'`, alt=i.title)
           .blog-slider__content
             span.blog-slider__code= i.timeline
             a.blog-slider__title(href=url_for(i.link)  alt='')= i.title

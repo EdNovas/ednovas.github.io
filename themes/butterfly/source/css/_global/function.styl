@@ -55,12 +55,17 @@ if hexo-config('enter_transitions')
   #footer
     animation: main 1s
 
-  #page-header
-    animation: header-effect 1s
+  // 页头和站点标题只保留位移/缩放，不再从透明淡入：淡入会让 LCP（首页大标题）晚 1 秒以上才算画出来。
+  // 位移放在页头里面的内容上，不移动整个 100vh 的页头，免得底下露出一条白边
+  #page-header #site-info,
+  #page-header #page-site-info,
+  #page-header #post-info,
+  #page-header #scroll-down
+    animation: headerNoOpacity 1s
 
   #site-title,
   #site-subtitle
-    animation: titlescale 1s
+    animation: titlescaleNoOpacity 1s
 
   #nav.show
     animation: headerNoOpacity 1s
@@ -138,6 +143,13 @@ if hexo-config('avatar.effect') == true
 
   100%
     opacity: 1
+    transform: scale(1)
+
+@keyframes titlescaleNoOpacity
+  0%
+    transform: scale(.7)
+
+  100%
     transform: scale(1)
 
 @keyframes search_close

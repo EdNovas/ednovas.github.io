@@ -660,7 +660,7 @@ cnzz_analytics:
 
 # Cloudflare Analytics
 # https://www.cloudflare.com/zh-tw/web-analytics/
-cloudflare_analytics: "d6704c4319ce48e883585dfd275af345"
+cloudflare_analytics: # 旧 token d6704c… 在 Cloudflare 里已经没有了，会报 CORS 错；现在的统计由 Cloudflare 自动注入
 
 # Microsoft Clarity
 # https://clarity.microsoft.com/
@@ -1188,7 +1188,7 @@ CDN:
 
   lazyload: https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js
   instantpage: https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js
-  typed: https://cdn.jsdelivr.net/npm/typed.js@3.0.0/lib/typed.min.js
+  typed: https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js # 3.x 没有 lib/ 目录，会 404
   pangu: https://cdn.jsdelivr.net/npm/pangu@4.0.7/dist/browser/pangu.min.js
 
   # photo

@@ -1,7 +1,9 @@
-# 訪客地圖（clustrmaps）先停用：globe.js 已经连不上，它的 iframe 还会从 staticfile.org 加载 jQuery 和字体，拖慢首页。要恢复就去掉下面的注释。
-# - class_name: user-map
-#   id_name: user-map
-#   name: 訪客地圖
-#   icon: fas fa-heartbeat
-#   order:
-#   html: '<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=wrUV1d5nKLrgx0hVLMnVEH1QZ2n_rsp0r62ZeW4WEyo"></script>'
+# 訪客地圖：ClustrMaps 已经挂了（它自己的 DNS 把域名解析到 127.0.0.1），2026-11-29 换成同一家的 MapMyVisitors，访客从零开始计。
+# globe.js 约 170KB，还会再拉一份 jQuery，所以等卡片快滚进屏幕时才加载，不拖慢首屏。
+# 宽度最多 300px（侧边栏掉到正文下面变成整行宽时，地球不会撑到七八百像素高）。
+- class_name: user-map
+  id_name: user-map
+  name: 訪客地圖
+  icon: fas fa-heartbeat
+  order:
+  html: '<div id="mmv-globe-box" style="min-height:260px;display:flex;justify-content:center"></div><script>(function(){var box=document.getElementById("mmv-globe-box");if(!box)return;function load(){if(document.getElementById("mmvst_globe"))return;var s=document.createElement("script");s.id="mmvst_globe";s.src="https://mapmyvisitors.com/globe.js?d=htI_Ai8B4oJOozsT4Oh6Riflll7Uf_DD_asqjCohAhg&w="+Math.min(box.clientWidth||260,300);box.appendChild(s);}if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){for(var i=0;i<es.length;i++){if(es[i].isIntersecting){io.disconnect();load();return;}}},{rootMargin:"300px"});io.observe(box);}else{load();}})();</script>'

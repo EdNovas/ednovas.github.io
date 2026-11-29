@@ -5,7 +5,7 @@ categories:
   - - AI
 date: 2026-11-18 16:00:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800
+cover: https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&auto=format&q=70
 #highlight_shrink: true
 ---
 

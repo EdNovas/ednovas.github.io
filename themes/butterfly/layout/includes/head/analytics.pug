@@ -9,12 +9,29 @@ if theme.baidu_analytics
     })();
 
 if theme.google_analytics
-  script(async src=`https://www.googletagmanager.com/gtag/js?id=${theme.google_analytics}`)
   script.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', '!{theme.google_analytics}');
+    // gtag.js 约 167KB：等页面 load 完、浏览器空闲时再加载，之前的事件先排在 dataLayer 里，加载后照常上报
+    (function () {
+      var loaded = false;
+      var load = function () {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=!{theme.google_analytics}';
+        document.head.appendChild(s);
+      };
+      var idle = function () {
+        if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
+        else setTimeout(load, 1500);
+      };
+      if (document.readyState === 'complete') idle();
+      else window.addEventListener('load', idle);
+    })();
 
 if theme.tencent_analytics
   script.

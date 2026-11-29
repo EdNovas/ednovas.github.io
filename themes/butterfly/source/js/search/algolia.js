@@ -1,8 +1,44 @@
 window.addEventListener('load', () => {
+  // instantsearch.js（约 86KB）和它的样式不再随页面加载：鼠标移到搜索按钮上、或第一次点开搜索时才加载并初始化
+  let searchReady = null
+  const loadSearch = () => {
+    if (searchReady) return searchReady
+    const algolia = GLOBAL_CONFIG.algolia
+    if (!(algolia.appId && algolia.apiKey && algolia.indexName)) {
+      console.error('Algolia setting is invalid!')
+      searchReady = Promise.resolve(false)
+      return searchReady
+    }
+    if (algolia.css && !document.querySelector('link[data-algolia-css]')) {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = algolia.css
+      link.setAttribute('data-algolia-css', '')
+      document.head.appendChild(link)
+    }
+    const lib = typeof instantsearch === 'function' ? Promise.resolve() : getScript(algolia.js)
+    searchReady = lib.then(() => {
+      initSearch()
+      return true
+    }).catch(err => {
+      // 加载失败（比如网络断了）就清掉，下次点开再试
+      console.error(err)
+      searchReady = null
+      return false
+    })
+    return searchReady
+  }
+
+  const focusInput = () => {
+    const input = document.querySelector('#algolia-search .ais-search-box--input')
+    input && input.focus()
+  }
+
   const openSearch = () => {
     document.body.style.cssText = 'width: 100%;overflow: hidden'
     document.querySelector('#algolia-search .search-dialog').style.display = 'block'
-    document.querySelector('#algolia-search .ais-search-box--input').focus()
+    focusInput()
+    loadSearch().then(ok => { ok && focusInput() })
     btf.fadeIn(document.getElementById('search-mask'), 0.5)
     // shortcut: ESC
     document.addEventListener('keydown', function f (event) {
@@ -22,23 +58,36 @@ window.addEventListener('load', () => {
   }
 
   const searchClickFn = () => {
-    document.querySelector('#search-button > .search').addEventListener('click', openSearch)
+    const $searchBtn = document.querySelector('#search-button > .search')
+    $searchBtn.addEventListener('click', openSearch)
+    // 鼠标移上去或手指按下时先开始加载，点开时多半已经好了
+    $searchBtn.addEventListener('pointerenter', loadSearch, { once: true })
+    $searchBtn.addEventListener('touchstart', loadSearch, { once: true, passive: true })
     document.getElementById('search-mask').addEventListener('click', closeSearch)
     document.querySelector('#algolia-search .search-close-button').addEventListener('click', closeSearch)
   }
 
   searchClickFn()
 
+  // 触屏没有 hover 预加载，而 iOS 只有在点按的同一个事件里 focus() 才会弹出键盘：
+  // 访客第一次滑动或触摸页面时就开始加载搜索，点开时输入框多半已经建好
+  if (window.matchMedia && window.matchMedia('(hover: none)').matches) {
+    const preload = () => {
+      window.removeEventListener('scroll', preload)
+      window.removeEventListener('touchstart', preload)
+      loadSearch()
+    }
+    window.addEventListener('scroll', preload, { once: true, passive: true })
+    window.addEventListener('touchstart', preload, { once: true, passive: true })
+  }
+
   window.addEventListener('pjax:complete', function () {
     getComputedStyle(document.querySelector('#algolia-search .search-dialog')).display === 'block' && closeSearch()
     searchClickFn()
   })
 
+  function initSearch () {
   const algolia = GLOBAL_CONFIG.algolia
-  const isAlgoliaValid = algolia.appId && algolia.apiKey && algolia.indexName
-  if (!isAlgoliaValid) {
-    return console.error('Algolia setting is invalid!')
-  }
 
   const search = instantsearch({
     appId: algolia.appId,
@@ -135,4 +184,5 @@ window.addEventListener('load', () => {
   window.pjax && search.on('render', () => {
     window.pjax.refresh(document.getElementById('algolia-hits'))
   })
+  }
 })

@@ -7,6 +7,9 @@
       apiKey: env.ALGOLIA_API_KEY || config.algolia.apiKey,
       indexName: env.ALGOLIA_INDEX_NAME || config.algolia.indexName,
       hits: theme.algolia_search.hits,
+      // 第一次打开搜索时才加载
+      js: url_for(theme.CDN.algolia_search),
+      css: url_for(theme.CDN.algolia_search_css),
       // search languages
       languages: {
         input_placeholder: _p("algolia_search.input_placeholder"),

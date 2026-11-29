@@ -1,5 +1,9 @@
 script.
-  (() => { 
+  (() => {
+    // 首页文章卡片的评论数：自建的 Twikoo（envId 是网址）直接发一个 POST 拿，不再为此加载约 100KB 的 twikoo.min.js；
+    // 卡片快滚进屏幕时才请求。envId 不是网址（腾讯云环境 ID）时还是走原来的 twikoo.getCommentsCount。
+    const envId = '!{theme.twikoo.envId}'
+
     const getCommentUrl = () => {
       const eleGroup = document.querySelectorAll('#recent-posts .article-title')
       let urlArray = []
@@ -9,29 +13,62 @@ script.
       return urlArray
     }
 
+    const fillCount = data => {
+      document.querySelectorAll('#recent-posts .twikoo-count').forEach((item,index) => {
+        if (data[index]) item.innerText = data[index].count
+      })
+    }
+
     const getCount = () => {
+      const urls = getCommentUrl()
+      if (!urls.length) return
+
+      if (/^https?:\/\//.test(envId)) {
+        // 不设 Content-Type（默认 text/plain），算简单请求，不触发 CORS 预检；Twikoo 后端照样按 JSON 解析
+        fetch(envId, {
+          method: 'POST',
+          body: JSON.stringify({ event: 'GET_COMMENTS_COUNT', urls, includeReply: false })
+        }).then(res => res.json()).then(res => {
+          if (!res || !Array.isArray(res.data)) throw new Error((res && res.message) || 'Twikoo count failed')
+          fillCount(res.data)
+        }).catch(function (err) {
+          console.log(err)
+        })
+        return
+      }
+
       const runTwikoo = () => {
         twikoo.getCommentsCount({
-          envId: '!{theme.twikoo.envId}',
+          envId,
           region: '!{theme.twikoo.region}',
-          urls: getCommentUrl(),
+          urls,
           includeReply: false
-        }).then(function (res) {
-          document.querySelectorAll('#recent-posts .twikoo-count').forEach((item,index) => {
-            item.innerText = res[index].count
-          })
-        }).catch(function (err) {
+        }).then(fillCount).catch(function (err) {
           console.log(err)
         })
       }
 
-        if (typeof twikoo === 'object') {
-          runTwikoo()
-        } else {
-          getScript('!{theme.CDN.twikoo}').then(runTwikoo)
-        }
+      if (typeof twikoo === 'object') {
+        runTwikoo()
+      } else {
+        getScript('!{theme.CDN.twikoo}').then(runTwikoo)
+      }
     }
 
-    window.pjax ? getCount() : window.addEventListener('load', getCount)
+    const start = () => {
+      // 观察每一个计数：页面重新打开时可能已经停在中间某张卡片（滚动位置被恢复）
+      const targets = document.querySelectorAll('#recent-posts .twikoo-count')
+      if (!targets.length) return
+      if (!('IntersectionObserver' in window)) return getCount()
+      const io = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting)) {
+          io.disconnect()
+          getCount()
+        }
+      }, { rootMargin: '300px' })
+      targets.forEach(t => io.observe(t))
+    }
+
+    window.pjax ? start() : window.addEventListener('load', start)
 
   })()

@@ -1,4 +1,9 @@
 if hexo-config('gitcalendar.enable')
+  // Vue 改成滚动时才加载：挂载前藏起 {{total}} 之类的原始模板，canvas 那一支不占位置（挂载后 Vue 会去掉 v-cloak）
+  .gitcalendar[v-cloak] > *
+    visibility hidden
+  .gitcalendar[v-cloak] #gitcalendarcanvasbox
+    display none
   .gitcalendar
     font-family SourceHanSans-Medium
     border 1px solid #DDDDDD

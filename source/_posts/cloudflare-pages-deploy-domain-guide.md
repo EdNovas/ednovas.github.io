@@ -5,7 +5,7 @@ categories:
   - - 杂
 date: 2026-03-10 16:19:00
 top_img: 'linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)'
-cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800
+cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format&q=70
 #highlight_shrink: true
 ---
 
