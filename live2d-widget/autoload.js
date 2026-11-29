@@ -27,7 +27,10 @@ function loadExternalResource(url, type) {
 }
 
 // 加载 waifu.css live2d.min.js waifu-tips.js
-if (screen.width >= 768) {
+// live2d.min.js 很重（PageSpeed 桌面端约 4.7 秒 CPU），等访客第一次动鼠标、滚动或按键再加载，不拖慢首屏
+function loadLive2d() {
+	if (window.__live2dLoaded) return;
+	window.__live2dLoaded = true;
 	Promise.all([
 		loadExternalResource(live2d_path + "waifu.css", "css"),
 		loadExternalResource(live2d_path + "live2d.min.js", "js"),
@@ -40,6 +43,14 @@ if (screen.width >= 768) {
 			cdnPath: "https://live2d-api.vercel.app/"
 		});
 	});
+}
+if (screen.width >= 768 && !window.__live2dLoaded) {
+	const events = ["pointermove", "pointerdown", "scroll", "keydown", "wheel", "touchstart"];
+	const onFirstInput = () => {
+		events.forEach(e => window.removeEventListener(e, onFirstInput));
+		loadLive2d();
+	};
+	events.forEach(e => window.addEventListener(e, onFirstInput, { once: true, passive: true }));
 }
 // initWidget 第一个参数为 waifu-tips.json 的路径，第二个参数为 API 地址
 // API 后端可自行搭建，参考 https://github.com/fghrsh/live2d_api

@@ -5,7 +5,7 @@
 <meta property="og:site_name" content="EdNovas的小站">
 <meta property="og:description" content="注： 本文由AI生成，ednovas编辑并审核发布。  2026-11-08 更新：新增 4.10 评论回复邮件：用 Resend，读者的评论被回复后会收到邮件提醒，免费，配置也最简单。  博客评论系统迁移记：Valine → Waline → Twikoo这个博客从 2021 年开通评论区，五年多里换了三套评论系统。 最早是 Valine + LeanCloud。今年 1 月 LeanCloud">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800">
+<meta property="og:image" content="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800&auto=format&q=70">
 <meta property="article:published_time" content="2026-10-19T16:30:00.000Z">
 <meta property="article:modified_time" content="2026-11-08T12:00:00.000Z">
 <meta property="article:author" content="EdNovas">
@@ -17,13 +17,31 @@
 <meta property="article:tag" content="Valine">
 <meta property="article:tag" content="D1">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800"><link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/830.circled-e-filled1.png"><link rel="canonical" href="https://ednovas.xyz/2026/10/19/comment-system-migration/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//www.google-analytics.com" crossorigin=""/><link rel="preconnect" href="//static.cloudflareinsights.com"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="google-site-verification" content="O9Uxirs5RzGyHijDvBe5okX6j2BxdRrzjxKkGI34B18"/><meta name="msvalidate.01" content="5651177152477FB9B4EBC45053EECDA3"/><link rel="manifest" href="/manifest.json"/><meta name="msapplication-TileColor" content="#000000"/><link rel="apple-touch-icon" sizes="180x180" href="/img/siteicon/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/siteicon/favicon-32x32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/siteicon/favicon-16x16.png"/><link rel="mask-icon" href="/img/siteicon/safari-pinned-tab.svg" color="#5bbad5"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/instantsearch.js@2.10.5/dist/instantsearch.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/instantsearch.js@2.10.5/dist/instantsearch.min.js" defer></script><script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-YD0DR40JLW"></script><script>window.dataLayer = window.dataLayer || [];
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800&auto=format&q=70"><link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/830.circled-e-filled1.png"><link rel="canonical" href="https://ednovas.xyz/2026/10/19/comment-system-migration/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//www.google-analytics.com" crossorigin=""/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="google-site-verification" content="O9Uxirs5RzGyHijDvBe5okX6j2BxdRrzjxKkGI34B18"/><meta name="msvalidate.01" content="5651177152477FB9B4EBC45053EECDA3"/><link rel="manifest" href="/manifest.json"/><meta name="msapplication-TileColor" content="#000000"/><link rel="apple-touch-icon" sizes="180x180" href="/img/siteicon/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/siteicon/favicon-32x32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/siteicon/favicon-16x16.png"/><link rel="mask-icon" href="/img/siteicon/safari-pinned-tab.svg" color="#5bbad5"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><script>window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-YD0DR40JLW');
-</script><script defer="defer" data-pjax="data-pjax" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;d6704c4319ce48e883585dfd275af345&quot;}"></script><script>const GLOBAL_CONFIG = { 
+// gtag.js 约 167KB：等页面 load 完、浏览器空闲时再加载，之前的事件先排在 dataLayer 里，加载后照常上报
+(function () {
+  var loaded = false;
+  var load = function () {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YD0DR40JLW';
+    document.head.appendChild(s);
+  };
+  var idle = function () {
+    if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
+    else setTimeout(load, 1500);
+  };
+  if (document.readyState === 'complete') idle();
+  else window.addEventListener('load', idle);
+})();
+</script><script>const GLOBAL_CONFIG = { 
   root: '/',
-  algolia: {"appId":"59FQUQ1CBL","apiKey":"07dbe3620a56feffda190697671f0a93","indexName":"ednovas","hits":{"per_page":10},"languages":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}.","hits_stats":"${hits} results found in ${time} ms"}},
+  algolia: {"appId":"59FQUQ1CBL","apiKey":"07dbe3620a56feffda190697671f0a93","indexName":"ednovas","hits":{"per_page":10},"js":"https://cdn.jsdelivr.net/npm/instantsearch.js@2.10.5/dist/instantsearch.min.js","css":"https://cdn.jsdelivr.net/npm/instantsearch.js@2.10.5/dist/instantsearch.min.css","languages":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}.","hits_stats":"${hits} results found in ${time} ms"}},
   localSearch: undefined,
   translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
   noticeOutdate: {"limitDay":30,"position":"top","messagePrev":"距离文章编辑已经过去了","messageNext":"天，实际情况可能有所变动。"},
@@ -629,7 +647,7 @@ gtag('config', 'G-YD0DR40JLW');
 <li><a target="_blank" rel="noopener" href="https://giscus.app/">Giscus</a></li>
 <li><a target="_blank" rel="noopener" href="https://remark42.com/">Remark42</a></li>
 </ul>
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="mailto:undefined">EdNovas</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://ednovas.xyz/2026/10/19/comment-system-migration/">https://ednovas.xyz/2026/10/19/comment-system-migration/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%8D%9A%E5%AE%A2/">博客</a><a class="post-meta__tags" href="/tags/Cloudflare-Workers/">Cloudflare Workers</a><a class="post-meta__tags" href="/tags/%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F/">评论系统</a><a class="post-meta__tags" href="/tags/Twikoo/">Twikoo</a><a class="post-meta__tags" href="/tags/Waline/">Waline</a><a class="post-meta__tags" href="/tags/Valine/">Valine</a><a class="post-meta__tags" href="/tags/D1/">D1</a></div><div class="post_share"><div class="social-share" data-image="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800" data-sites="qq,wechat,weibo,qzone"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/js/social-share.min.js" defer></script></div></div><div class="ads-wrap"><a href="https://ednovas.me/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Snipaste_2021-11-20_17-48-37.png"><center><h3>EdNovas云————高性价比，节点覆盖80+国家，多地区奈飞迪士尼等流媒体解锁</h3></center></a></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/2026/10/30/mondoze-mac-mini/"><img class="prev-cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-mac-mini-m4.png" onerror="onerror=null;src='https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/silhouette-seashore-pink-sky-man-standing-smoke-can-sunset-5120x2880-3150.webp'" alt="cover of previous post"><div class="pagination-info"><div class="label">Previous Post</div><div class="prev_info">Mondoze 云端 Mac mini M4 与 BX 独立服务器</div></div></a></div><div class="next-post pull-right"><a href="/2026/09/30/mondoze/"><img class="next-cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze.webp" onerror="onerror=null;src='https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/silhouette-seashore-pink-sky-man-standing-smoke-can-sunset-5120x2880-3150.webp'" alt="cover of next post"><div class="pagination-info"><div class="label">Next Post</div><div class="next_info">Mondoze VPS</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span> Related Articles</span></div><div class="relatedPosts-list"><div><a href="/2026/05/11/ai-blog-creation/" title="如何5小时内用AI快速创建一个完整博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/ai-blog-cover3.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-05-11</div><div class="title">如何5小时内用AI快速创建一个完整博客</div></div></a></div><div><a href="/2026/03/05/hexo-github-actions-deploy/" title="GitHub Actions 自动部署 Hexo 博客"><img class="cover" data-lazy-src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=800" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-03-05</div><div class="title">GitHub Actions 自动部署 Hexo 博客</div></div></a></div><div><a href="/2021/07/20/hugo/" title="如何使用hugo+github pages搭建一个个人博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/200316_hugo.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-20</div><div class="title">如何使用hugo+github pages搭建一个个人博客</div></div></a></div><div><a href="/2021/07/03/blog/" title="如何挑选博客框架、在线博客平台"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/blogging.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-03</div><div class="title">如何挑选博客框架、在线博客平台</div></div></a></div><div><a href="/2021/07/01/typecho/" title="typecho搭建个人博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/3907993163.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-01</div><div class="title">typecho搭建个人博客</div></div></a></div><div><a href="/2021/05/03/hexoencrypt/" title="Hexo博客加密插件"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/encriptar-telefono.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-05-03</div><div class="title">Hexo博客加密插件</div></div></a></div></div></div><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> Comment</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%9A%E5%AE%A2%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E8%BF%81%E7%A7%BB%E8%AE%B0%EF%BC%9AValine-%E2%86%92-Waline-%E2%86%92-Twikoo"><span class="toc-number">1.</span> <span class="toc-text">博客评论系统迁移记：Valine → Waline → Twikoo</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%BF%81%E7%A7%BB%E5%8E%86%E7%A8%8B"><span class="toc-number">1.1.</span> <span class="toc-text">一、迁移历程</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E6%97%B6%E9%97%B4%E7%BA%BF"><span class="toc-number">1.1.1.</span> <span class="toc-text">1.1 时间线</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E7%AC%AC%E4%B8%80%E4%BB%A3%EF%BC%9AValine-LeanCloud%EF%BC%882021-02-%E2%86%92-2026-04%EF%BC%89"><span class="toc-number">1.1.2.</span> <span class="toc-text">1.2 第一代：Valine + LeanCloud（2021-02 → 2026-04）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-3-%E7%AC%AC%E4%BA%8C%E4%BB%A3%EF%BC%9AWaline-Vercel-Neon%EF%BC%882026-04-%E2%86%92-%E6%9C%80%E6%99%9A-2026-09-10%EF%BC%89"><span class="toc-number">1.1.3.</span> <span class="toc-text">1.3 第二代：Waline + Vercel + Neon（2026-04 → 最晚 2026-09-10）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-4-%E4%BA%8B%E6%95%85%EF%BC%9AVercel-%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81%EF%BC%8C%E8%AF%84%E8%AE%BA%E5%8C%BA%E9%9D%99%E9%BB%98%E6%8C%82%E6%8E%89"><span class="toc-number">1.1.4.</span> <span class="toc-text">1.4 事故：Vercel 账号被封，评论区静默挂掉</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-5-%E6%89%BE%E5%9B%9E%E7%8E%B0%E5%9C%BA%EF%BC%9A%E7%A1%AE%E8%AE%A4%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2%E4%BD%8D%E7%BD%AE"><span class="toc-number">1.1.5.</span> <span class="toc-text">1.5 找回现场：确认后端部署位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-6-%E6%8A%A2%E6%95%91%E6%95%B0%E6%8D%AE%EF%BC%9ALeanCloud-Neon-%E4%B8%A4%E5%A4%B4%E6%89%BE"><span class="toc-number">1.1.6.</span> <span class="toc-text">1.6 抢救数据：LeanCloud + Neon 两头找</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-7-%E7%AC%AC%E4%B8%89%E4%BB%A3%EF%BC%9ATwikoo-Cloudflare-Workers-D1%EF%BC%882026-10-19-%E8%B5%B7%EF%BC%89"><span class="toc-number">1.1.7.</span> <span class="toc-text">1.7 第三代：Twikoo + Cloudflare Workers + D1（2026-10-19 起）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94"><span class="toc-number">1.2.</span> <span class="toc-text">二、评论系统横向对比</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E5%9F%BA%E6%9C%AC%E4%BF%A1%E6%81%AF"><span class="toc-number">1.2.1.</span> <span class="toc-text">2.1 基本信息</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E9%80%90%E4%B8%AA%E7%82%B9%E8%AF%84"><span class="toc-number">1.2.2.</span> <span class="toc-text">2.2 逐个点评</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E9%80%89%E5%9E%8B%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.2.3.</span> <span class="toc-text">2.3 选型建议</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E9%80%89%E6%8B%A9-Twikoo-Cloudflare-Workers-D1-%E7%9A%84%E7%90%86%E7%94%B1"><span class="toc-number">1.3.</span> <span class="toc-text">三、选择 Twikoo + Cloudflare Workers + D1 的理由</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E9%80%89%E6%8B%A9%E7%90%86%E7%94%B1"><span class="toc-number">1.3.1.</span> <span class="toc-text">3.1 选择理由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6"><span class="toc-number">1.3.2.</span> <span class="toc-text">3.2 免费额度</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E4%BB%A3%E4%BB%B7"><span class="toc-number">1.3.3.</span> <span class="toc-text">3.3 代价</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%EF%BC%9ATwikoo-Cloudflare-Workers-D1"><span class="toc-number">1.4.</span> <span class="toc-text">四、部署教程：Twikoo + Cloudflare Workers + D1</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C"><span class="toc-number">1.4.1.</span> <span class="toc-text">4.1 准备工作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-%E5%85%8B%E9%9A%86%E5%B9%B6%E6%9E%84%E5%BB%BA"><span class="toc-number">1.4.2.</span> <span class="toc-text">4.2 克隆并构建</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-%E5%88%9B%E5%BB%BA-D1-%E6%95%B0%E6%8D%AE%E5%BA%93"><span class="toc-number">1.4.3.</span> <span class="toc-text">4.3 创建 D1 数据库</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-%E7%BC%96%E5%86%99-wrangler-toml-%E5%B9%B6%E5%BB%BA%E8%A1%A8"><span class="toc-number">1.4.4.</span> <span class="toc-text">4.4 编写 wrangler.toml 并建表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-5-%E9%83%A8%E7%BD%B2%E5%B9%B6%E7%BB%91%E5%AE%9A%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9F%9F%E5%90%8D"><span class="toc-number">1.4.5.</span> <span class="toc-text">4.5 部署并绑定自定义域名</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-6-%E9%AA%8C%E8%AF%81"><span class="toc-number">1.4.6.</span> <span class="toc-text">4.6 验证</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-7-%E8%AE%BE%E7%BD%AE%E7%AE%A1%E7%90%86%E5%91%98%E5%AF%86%E7%A0%81"><span class="toc-number">1.4.7.</span> <span class="toc-text">4.7 设置管理员密码</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-8-%E7%AE%A1%E7%90%86%E9%9D%A2%E6%9D%BF%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.8.</span> <span class="toc-text">4.8 管理面板配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-9-Telegram-%E9%80%9A%E7%9F%A5"><span class="toc-number">1.4.9.</span> <span class="toc-text">4.9 Telegram 通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-10-%E8%AF%84%E8%AE%BA%E5%9B%9E%E5%A4%8D%E9%82%AE%E4%BB%B6%EF%BC%9A%E7%94%A8-Resend%EF%BC%88%E5%85%8D%E8%B4%B9%E3%80%81%E9%85%8D%E7%BD%AE%E6%9C%80%E7%AE%80%E5%8D%95%EF%BC%89"><span class="toc-number">1.4.10.</span> <span class="toc-text">4.10 评论回复邮件：用 Resend（免费、配置最简单）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%80%89%E7%94%A8-Resend"><span class="toc-number">1.4.10.1.</span> <span class="toc-text">选用 Resend</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B3%A8%E5%86%8C-Resend-%E5%B9%B6%E9%AA%8C%E8%AF%81%E5%8F%91%E4%BF%A1%E5%9F%9F%E5%90%8D"><span class="toc-number">1.4.10.2.</span> <span class="toc-text">注册 Resend 并验证发信域名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%88%9B%E5%BB%BA-API-Key"><span class="toc-number">1.4.10.3.</span> <span class="toc-text">创建 API Key</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9C%A8-Twikoo-%E7%AE%A1%E7%90%86%E9%9D%A2%E6%9D%BF%E9%87%8C%E5%A1%AB%E5%86%99"><span class="toc-number">1.4.10.4.</span> <span class="toc-text">在 Twikoo 管理面板里填写</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8F%91%E9%82%AE%E4%BB%B6%E7%9A%84%E6%83%85%E5%86%B5"><span class="toc-number">1.4.10.5.</span> <span class="toc-text">发邮件的情况</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B5%8B%E8%AF%95"><span class="toc-number">1.4.10.6.</span> <span class="toc-text">测试</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-11-%E5%8D%87%E7%BA%A7"><span class="toc-number">1.4.11.</span> <span class="toc-text">4.11 升级</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81Butterfly-%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.</span> <span class="toc-text">五、Butterfly 配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#5-1-%E4%BF%AE%E6%94%B9-config-butterfly-yml"><span class="toc-number">1.5.1.</span> <span class="toc-text">5.1 修改 _config.butterfly.yml</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-2-%E6%94%B9%E4%BA%86%E9%85%8D%E7%BD%AE%EF%BC%8C%E9%A1%B5%E9%9D%A2%E4%B8%8A%E8%BF%98%E6%98%AF-Waline"><span class="toc-number">1.5.2.</span> <span class="toc-text">5.2 改了配置，页面上还是 Waline</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-3-twikoo-min-js-%E4%B8%8E%E7%89%88%E6%9C%AC%E5%8F%B7"><span class="toc-number">1.5.3.</span> <span class="toc-text">5.3 twikoo.min.js 与版本号</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-4-%E9%83%A8%E7%BD%B2%E5%AE%8C%E8%AE%BF%E5%AE%A2%E7%9C%8B%E5%88%B0%E7%9A%84%E8%BF%98%E6%98%AF%E6%97%A7%E8%AF%84%E8%AE%BA%E5%8C%BA"><span class="toc-number">1.5.4.</span> <span class="toc-text">5.4 部署完访客看到的还是旧评论区</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E6%97%A7%E8%AF%84%E8%AE%BA%E8%BF%81%E7%A7%BB"><span class="toc-number">1.6.</span> <span class="toc-text">六、旧评论迁移</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#6-1-%E4%B8%8D%E7%94%A8%E5%90%8E%E5%8F%B0%E5%AF%BC%E5%85%A5%E7%9A%84%E5%8E%9F%E5%9B%A0"><span class="toc-number">1.6.1.</span> <span class="toc-text">6.1 不用后台导入的原因</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-2-Twikoo-%E7%9A%84%E8%AF%84%E8%AE%BA%E8%A1%A8"><span class="toc-number">1.6.2.</span> <span class="toc-text">6.2 Twikoo 的评论表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-3-%E8%BD%AC%E6%8D%A2%E6%97%B6%E7%9A%84%E4%B9%9D%E4%B8%AA%E5%9D%91"><span class="toc-number">1.6.3.</span> <span class="toc-text">6.3 转换时的九个坑</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-4-%E5%85%B3%E9%94%AE%E4%BB%A3%E7%A0%81%EF%BC%88%E7%A4%BA%E6%84%8F%EF%BC%89"><span class="toc-number">1.6.4.</span> <span class="toc-text">6.4 关键代码（示意）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-5-%E5%85%88%E6%9C%AC%E5%9C%B0%EF%BC%8C%E5%86%8D%E7%BA%BF%E4%B8%8A"><span class="toc-number">1.6.5.</span> <span class="toc-text">6.5 先本地，再线上</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-6-%E8%BF%81%E7%A7%BB%E7%BB%93%E6%9E%9C"><span class="toc-number">1.6.6.</span> <span class="toc-text">6.6 迁移结果</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-7-%E5%A4%87%E4%BB%BD"><span class="toc-number">1.6.7.</span> <span class="toc-text">6.7 备份</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E8%B8%A9%E5%9D%91%E6%B1%87%E6%80%BB"><span class="toc-number">1.7.</span> <span class="toc-text">七、踩坑汇总</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">1.8.</span> <span class="toc-text">八、写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">1.9.</span> <span class="toc-text">参考资料</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer" style="background: linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)"><div id="footer-wrap"><div class="copyright">&copy;2020 - 2026 By EdNovas</div><div class="framework-info"><span>Framework </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>Theme </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">已经到底啦！再往下划要坏掉啦！</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="font-plus" type="button" title="Increase font size"><i class="fas fa-plus"></i></button><button id="font-minus" type="button" title="Decrease font size"><i class="fas fa-minus"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">繁</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="Scroll To Comments"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="Back To Top"><i class="fas fa-arrow-up"></i></button></div></div><div id="algolia-search"><div class="search-dialog"><div class="search-dialog__title" id="algolia-search-title">Algolia</div><div id="algolia-input-panel"><div id="algolia-search-input"></div></div><hr/><div id="algolia-search-results"><div id="algolia-hits"></div><div id="algolia-pagination"></div><div id="algolia-stats"></div></div><span class="search-close-button"><i class="fas fa-times"></i></span></div><div id="search-mask"></div></div><div><script src="https://cdn.jsdelivr.net/npm/vue@2.6.11"></script><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><script>function panguFn () {
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="mailto:undefined">EdNovas</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://ednovas.xyz/2026/10/19/comment-system-migration/">https://ednovas.xyz/2026/10/19/comment-system-migration/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%8D%9A%E5%AE%A2/">博客</a><a class="post-meta__tags" href="/tags/Cloudflare-Workers/">Cloudflare Workers</a><a class="post-meta__tags" href="/tags/%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F/">评论系统</a><a class="post-meta__tags" href="/tags/Twikoo/">Twikoo</a><a class="post-meta__tags" href="/tags/Waline/">Waline</a><a class="post-meta__tags" href="/tags/Valine/">Valine</a><a class="post-meta__tags" href="/tags/D1/">D1</a></div><div class="post_share"><div class="social-share" data-image="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800&amp;auto=format&amp;q=70" data-sites="qq,wechat,weibo,qzone"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/social-share.js@1.0.16/dist/js/social-share.min.js" defer></script></div></div><div class="ads-wrap"><a href="https://ednovas.me/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/Snipaste_2021-11-20_17-48-37.png"><center><h3>EdNovas云————高性价比，节点覆盖80+国家，多地区奈飞迪士尼等流媒体解锁</h3></center></a></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/2026/10/30/mondoze-mac-mini/"><img class="prev-cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze-mac-mini-m4.png" onerror="onerror=null;src='https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/silhouette-seashore-pink-sky-man-standing-smoke-can-sunset-5120x2880-3150.webp'" alt="cover of previous post"><div class="pagination-info"><div class="label">Previous Post</div><div class="prev_info">Mondoze 云端 Mac mini M4 与 BX 独立服务器</div></div></a></div><div class="next-post pull-right"><a href="/2026/09/30/mondoze/"><img class="next-cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/mondoze.webp" onerror="onerror=null;src='https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/silhouette-seashore-pink-sky-man-standing-smoke-can-sunset-5120x2880-3150.webp'" alt="cover of next post"><div class="pagination-info"><div class="label">Next Post</div><div class="next_info">Mondoze VPS</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span> Related Articles</span></div><div class="relatedPosts-list"><div><a href="/2026/05/11/ai-blog-creation/" title="如何5小时内用AI快速创建一个完整博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/ai-blog-cover3.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-05-11</div><div class="title">如何5小时内用AI快速创建一个完整博客</div></div></a></div><div><a href="/2026/03/05/hexo-github-actions-deploy/" title="GitHub Actions 自动部署 Hexo 博客"><img class="cover" data-lazy-src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=800&auto=format&q=70" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-03-05</div><div class="title">GitHub Actions 自动部署 Hexo 博客</div></div></a></div><div><a href="/2021/07/20/hugo/" title="如何使用hugo+github pages搭建一个个人博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/200316_hugo.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-20</div><div class="title">如何使用hugo+github pages搭建一个个人博客</div></div></a></div><div><a href="/2021/07/03/blog/" title="如何挑选博客框架、在线博客平台"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/blogging.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-03</div><div class="title">如何挑选博客框架、在线博客平台</div></div></a></div><div><a href="/2021/07/01/typecho/" title="typecho搭建个人博客"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/3907993163.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-07-01</div><div class="title">typecho搭建个人博客</div></div></a></div><div><a href="/2021/05/03/hexoencrypt/" title="Hexo博客加密插件"><img class="cover" data-lazy-src="https://cdn.jsdelivr.net/gh/ednovas/CDN/New%20folder/encriptar-telefono.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2021-05-03</div><div class="title">Hexo博客加密插件</div></div></a></div></div></div><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> Comment</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%9A%E5%AE%A2%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E8%BF%81%E7%A7%BB%E8%AE%B0%EF%BC%9AValine-%E2%86%92-Waline-%E2%86%92-Twikoo"><span class="toc-number">1.</span> <span class="toc-text">博客评论系统迁移记：Valine → Waline → Twikoo</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%BF%81%E7%A7%BB%E5%8E%86%E7%A8%8B"><span class="toc-number">1.1.</span> <span class="toc-text">一、迁移历程</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E6%97%B6%E9%97%B4%E7%BA%BF"><span class="toc-number">1.1.1.</span> <span class="toc-text">1.1 时间线</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E7%AC%AC%E4%B8%80%E4%BB%A3%EF%BC%9AValine-LeanCloud%EF%BC%882021-02-%E2%86%92-2026-04%EF%BC%89"><span class="toc-number">1.1.2.</span> <span class="toc-text">1.2 第一代：Valine + LeanCloud（2021-02 → 2026-04）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-3-%E7%AC%AC%E4%BA%8C%E4%BB%A3%EF%BC%9AWaline-Vercel-Neon%EF%BC%882026-04-%E2%86%92-%E6%9C%80%E6%99%9A-2026-09-10%EF%BC%89"><span class="toc-number">1.1.3.</span> <span class="toc-text">1.3 第二代：Waline + Vercel + Neon（2026-04 → 最晚 2026-09-10）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-4-%E4%BA%8B%E6%95%85%EF%BC%9AVercel-%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81%EF%BC%8C%E8%AF%84%E8%AE%BA%E5%8C%BA%E9%9D%99%E9%BB%98%E6%8C%82%E6%8E%89"><span class="toc-number">1.1.4.</span> <span class="toc-text">1.4 事故：Vercel 账号被封，评论区静默挂掉</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-5-%E6%89%BE%E5%9B%9E%E7%8E%B0%E5%9C%BA%EF%BC%9A%E7%A1%AE%E8%AE%A4%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2%E4%BD%8D%E7%BD%AE"><span class="toc-number">1.1.5.</span> <span class="toc-text">1.5 找回现场：确认后端部署位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-6-%E6%8A%A2%E6%95%91%E6%95%B0%E6%8D%AE%EF%BC%9ALeanCloud-Neon-%E4%B8%A4%E5%A4%B4%E6%89%BE"><span class="toc-number">1.1.6.</span> <span class="toc-text">1.6 抢救数据：LeanCloud + Neon 两头找</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-7-%E7%AC%AC%E4%B8%89%E4%BB%A3%EF%BC%9ATwikoo-Cloudflare-Workers-D1%EF%BC%882026-10-19-%E8%B5%B7%EF%BC%89"><span class="toc-number">1.1.7.</span> <span class="toc-text">1.7 第三代：Twikoo + Cloudflare Workers + D1（2026-10-19 起）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94"><span class="toc-number">1.2.</span> <span class="toc-text">二、评论系统横向对比</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E5%9F%BA%E6%9C%AC%E4%BF%A1%E6%81%AF"><span class="toc-number">1.2.1.</span> <span class="toc-text">2.1 基本信息</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E9%80%90%E4%B8%AA%E7%82%B9%E8%AF%84"><span class="toc-number">1.2.2.</span> <span class="toc-text">2.2 逐个点评</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E9%80%89%E5%9E%8B%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.2.3.</span> <span class="toc-text">2.3 选型建议</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E9%80%89%E6%8B%A9-Twikoo-Cloudflare-Workers-D1-%E7%9A%84%E7%90%86%E7%94%B1"><span class="toc-number">1.3.</span> <span class="toc-text">三、选择 Twikoo + Cloudflare Workers + D1 的理由</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E9%80%89%E6%8B%A9%E7%90%86%E7%94%B1"><span class="toc-number">1.3.1.</span> <span class="toc-text">3.1 选择理由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6"><span class="toc-number">1.3.2.</span> <span class="toc-text">3.2 免费额度</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E4%BB%A3%E4%BB%B7"><span class="toc-number">1.3.3.</span> <span class="toc-text">3.3 代价</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%EF%BC%9ATwikoo-Cloudflare-Workers-D1"><span class="toc-number">1.4.</span> <span class="toc-text">四、部署教程：Twikoo + Cloudflare Workers + D1</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C"><span class="toc-number">1.4.1.</span> <span class="toc-text">4.1 准备工作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-%E5%85%8B%E9%9A%86%E5%B9%B6%E6%9E%84%E5%BB%BA"><span class="toc-number">1.4.2.</span> <span class="toc-text">4.2 克隆并构建</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-%E5%88%9B%E5%BB%BA-D1-%E6%95%B0%E6%8D%AE%E5%BA%93"><span class="toc-number">1.4.3.</span> <span class="toc-text">4.3 创建 D1 数据库</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-%E7%BC%96%E5%86%99-wrangler-toml-%E5%B9%B6%E5%BB%BA%E8%A1%A8"><span class="toc-number">1.4.4.</span> <span class="toc-text">4.4 编写 wrangler.toml 并建表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-5-%E9%83%A8%E7%BD%B2%E5%B9%B6%E7%BB%91%E5%AE%9A%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9F%9F%E5%90%8D"><span class="toc-number">1.4.5.</span> <span class="toc-text">4.5 部署并绑定自定义域名</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-6-%E9%AA%8C%E8%AF%81"><span class="toc-number">1.4.6.</span> <span class="toc-text">4.6 验证</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-7-%E8%AE%BE%E7%BD%AE%E7%AE%A1%E7%90%86%E5%91%98%E5%AF%86%E7%A0%81"><span class="toc-number">1.4.7.</span> <span class="toc-text">4.7 设置管理员密码</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-8-%E7%AE%A1%E7%90%86%E9%9D%A2%E6%9D%BF%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.8.</span> <span class="toc-text">4.8 管理面板配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-9-Telegram-%E9%80%9A%E7%9F%A5"><span class="toc-number">1.4.9.</span> <span class="toc-text">4.9 Telegram 通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-10-%E8%AF%84%E8%AE%BA%E5%9B%9E%E5%A4%8D%E9%82%AE%E4%BB%B6%EF%BC%9A%E7%94%A8-Resend%EF%BC%88%E5%85%8D%E8%B4%B9%E3%80%81%E9%85%8D%E7%BD%AE%E6%9C%80%E7%AE%80%E5%8D%95%EF%BC%89"><span class="toc-number">1.4.10.</span> <span class="toc-text">4.10 评论回复邮件：用 Resend（免费、配置最简单）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%80%89%E7%94%A8-Resend"><span class="toc-number">1.4.10.1.</span> <span class="toc-text">选用 Resend</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B3%A8%E5%86%8C-Resend-%E5%B9%B6%E9%AA%8C%E8%AF%81%E5%8F%91%E4%BF%A1%E5%9F%9F%E5%90%8D"><span class="toc-number">1.4.10.2.</span> <span class="toc-text">注册 Resend 并验证发信域名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%88%9B%E5%BB%BA-API-Key"><span class="toc-number">1.4.10.3.</span> <span class="toc-text">创建 API Key</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9C%A8-Twikoo-%E7%AE%A1%E7%90%86%E9%9D%A2%E6%9D%BF%E9%87%8C%E5%A1%AB%E5%86%99"><span class="toc-number">1.4.10.4.</span> <span class="toc-text">在 Twikoo 管理面板里填写</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8F%91%E9%82%AE%E4%BB%B6%E7%9A%84%E6%83%85%E5%86%B5"><span class="toc-number">1.4.10.5.</span> <span class="toc-text">发邮件的情况</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B5%8B%E8%AF%95"><span class="toc-number">1.4.10.6.</span> <span class="toc-text">测试</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-11-%E5%8D%87%E7%BA%A7"><span class="toc-number">1.4.11.</span> <span class="toc-text">4.11 升级</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81Butterfly-%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.</span> <span class="toc-text">五、Butterfly 配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#5-1-%E4%BF%AE%E6%94%B9-config-butterfly-yml"><span class="toc-number">1.5.1.</span> <span class="toc-text">5.1 修改 _config.butterfly.yml</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-2-%E6%94%B9%E4%BA%86%E9%85%8D%E7%BD%AE%EF%BC%8C%E9%A1%B5%E9%9D%A2%E4%B8%8A%E8%BF%98%E6%98%AF-Waline"><span class="toc-number">1.5.2.</span> <span class="toc-text">5.2 改了配置，页面上还是 Waline</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-3-twikoo-min-js-%E4%B8%8E%E7%89%88%E6%9C%AC%E5%8F%B7"><span class="toc-number">1.5.3.</span> <span class="toc-text">5.3 twikoo.min.js 与版本号</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-4-%E9%83%A8%E7%BD%B2%E5%AE%8C%E8%AE%BF%E5%AE%A2%E7%9C%8B%E5%88%B0%E7%9A%84%E8%BF%98%E6%98%AF%E6%97%A7%E8%AF%84%E8%AE%BA%E5%8C%BA"><span class="toc-number">1.5.4.</span> <span class="toc-text">5.4 部署完访客看到的还是旧评论区</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E6%97%A7%E8%AF%84%E8%AE%BA%E8%BF%81%E7%A7%BB"><span class="toc-number">1.6.</span> <span class="toc-text">六、旧评论迁移</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#6-1-%E4%B8%8D%E7%94%A8%E5%90%8E%E5%8F%B0%E5%AF%BC%E5%85%A5%E7%9A%84%E5%8E%9F%E5%9B%A0"><span class="toc-number">1.6.1.</span> <span class="toc-text">6.1 不用后台导入的原因</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-2-Twikoo-%E7%9A%84%E8%AF%84%E8%AE%BA%E8%A1%A8"><span class="toc-number">1.6.2.</span> <span class="toc-text">6.2 Twikoo 的评论表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-3-%E8%BD%AC%E6%8D%A2%E6%97%B6%E7%9A%84%E4%B9%9D%E4%B8%AA%E5%9D%91"><span class="toc-number">1.6.3.</span> <span class="toc-text">6.3 转换时的九个坑</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-4-%E5%85%B3%E9%94%AE%E4%BB%A3%E7%A0%81%EF%BC%88%E7%A4%BA%E6%84%8F%EF%BC%89"><span class="toc-number">1.6.4.</span> <span class="toc-text">6.4 关键代码（示意）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-5-%E5%85%88%E6%9C%AC%E5%9C%B0%EF%BC%8C%E5%86%8D%E7%BA%BF%E4%B8%8A"><span class="toc-number">1.6.5.</span> <span class="toc-text">6.5 先本地，再线上</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-6-%E8%BF%81%E7%A7%BB%E7%BB%93%E6%9E%9C"><span class="toc-number">1.6.6.</span> <span class="toc-text">6.6 迁移结果</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-7-%E5%A4%87%E4%BB%BD"><span class="toc-number">1.6.7.</span> <span class="toc-text">6.7 备份</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E8%B8%A9%E5%9D%91%E6%B1%87%E6%80%BB"><span class="toc-number">1.7.</span> <span class="toc-text">七、踩坑汇总</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">1.8.</span> <span class="toc-text">八、写在最后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">1.9.</span> <span class="toc-text">参考资料</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer" style="background: linear-gradient(20deg, #0062be, #925696, #cc426e, #fb0347)"><div id="footer-wrap"><div class="copyright">&copy;2020 - 2026 By EdNovas</div><div class="framework-info"><span>Framework </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>Theme </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">已经到底啦！再往下划要坏掉啦！</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="font-plus" type="button" title="Increase font size"><i class="fas fa-plus"></i></button><button id="font-minus" type="button" title="Decrease font size"><i class="fas fa-minus"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">繁</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="Scroll To Comments"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="Back To Top"><i class="fas fa-arrow-up"></i></button></div></div><div id="algolia-search"><div class="search-dialog"><div class="search-dialog__title" id="algolia-search-title">Algolia</div><div id="algolia-input-panel"><div id="algolia-search-input"></div></div><hr/><div id="algolia-search-results"><div id="algolia-hits"></div><div id="algolia-pagination"></div><div id="algolia-stats"></div></div><span class="search-close-button"><i class="fas fa-times"></i></span></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><script>function panguFn () {
   if (typeof pangu === 'object') pangu.autoSpacingPage()
   else {
     getScript('https://cdn.jsdelivr.net/npm/pangu@4.0.7/dist/browser/pangu.min.js')
@@ -697,249 +715,282 @@ document.addEventListener('DOMContentLoaded', panguInit)</script><script src="/j
       loadTwikoo()
     }
   }
-})()</script><script>var gitcalendar = new Vue({
-  el: '#gitcalendar',
-  data: {
-    simplemode: false,
-    user: 'EdNovas',
-    fixed: 'fixed',
-    px: 'px',
-    x: '',
-    y: '',
-    span1: '',
-    span2: '',
-    month: ['一月', '二月', '三月', '四月', '五月', '六月', '七月', '八月', '九月', '十月', '十一月', '十二月'],
-    monthchange: [],
-    oneyearbeforeday: '',
-    thisday: '',
-    amonthago: '',
-    aweekago: '',
-    weekdatacore: 0,
-    datacore: 0,
-    total: 0,
-    datadate: '',
-    data: [],
-    positionplusdata: [],
-    firstweek: [],
-    lastweek: [],
-    beforeweek: [],
-    thisweekdatacore: 0,
-    mounthbeforeday: 0,
-    mounthfirstindex: 0,
-    crispedges: 'crispedges',
-    thisdayindex: 0,
-    amonthagoindex: 0,
-    amonthagoweek: [],
-    firstdate: [],
-    first2date: [],
-    montharrbefore: [],
-    monthindex: 0,
-    color: ['#ebedf0', '#fdcdec', '#fc9bd9', '#fa6ac5', '#f838b2', '#f5089f', '#c4067e', '#92055e', '#540336', '#48022f', '#30021f']
-  },
-  methods: {
-    selectStyle(data, event) {
-      document.querySelector('.angle-wrapper').style.display = 'block'
-      this.span1 = data.date;
-      this.span2 = data.count;
-      this.x = event.clientX - 100;
-      this.y = event.clientY - 60
-    },
-    outStyle() {
-      document.querySelector('.angle-wrapper').style.display = 'none'
-    },
-    thiscolor(x) {
-      if (x === 0) {
-        let i = parseInt(x / 2);
-        return this.color[0]
-      } else if (x < 2) {
-        return this.color[1]
-      } else if (x < 20) {
-        let i = parseInt(x / 2);
-        return this.color[i]
-      } else {
-        return this.color[9]
-      }
-    },
-  }
-});
-var apiurl = '' ? 'https:///api?' : 'https://githubapi.ryanchristian.dev/user/'
-var githubapiurl = apiurl + gitcalendar.user;
-//canvas绘图
-function responsiveChart() {
-  let c = document.getElementById("gitcanvas");
-  if (c) {
-    let cmessage = document.getElementById("gitmessage");
-    let ctx = c.getContext("2d");
-    c.width = document.getElementById("gitcalendarcanvasbox").offsetWidth;
-    let linemaxwitdh = 0.96 * c.width / gitcalendar.data.length;
-    c.height = 9 * linemaxwitdh;
-    let lineminwitdh = 0.8 * linemaxwitdh;
-    let setposition = {
-      x: 0.02 * c.width,
-      y: 0.025 * c.width
-    };
-    for (let week in gitcalendar.data) {
-      weekdata = gitcalendar.data[week];
-      for (let day in weekdata) {
-        let dataitem = {
-          date: "",
-          count: "",
-          x: 0,
-          y: 0
-        };
-        gitcalendar.positionplusdata.push(dataitem);
-        ctx.fillStyle = gitcalendar.thiscolor(weekdata[day].count);
-        setposition.y = Math.round(setposition.y * 100) / 100;
-        dataitem.date = weekdata[day].date;
-        dataitem.count = weekdata[day].count;
-        dataitem.x = setposition.x;
-        dataitem.y = setposition.y;
-        ctx.fillRect(setposition.x, setposition.y, lineminwitdh, lineminwitdh);
-        setposition.y = setposition.y + linemaxwitdh
-      };
-      setposition.y = 0.025 * c.width;
-      setposition.x = setposition.x + linemaxwitdh
-    };
-    ctx.font = "600  Arial";
-    ctx.fillStyle = '#aaa';
-    ctx.fillText("日", 0, 1.9 * linemaxwitdh);
-    ctx.fillText("二", 0, 3.9 * linemaxwitdh);
-    ctx.fillText("四", 0, 5.9 * linemaxwitdh);
-    ctx.fillText("六", 0, 7.9 * linemaxwitdh);
-    let monthindexlist = c.width / 24;
-    for (let index in gitcalendar.monthchange) {
-      ctx.fillText(gitcalendar.monthchange[index], monthindexlist, 0.7 * linemaxwitdh);
-      monthindexlist = monthindexlist + c.width / 12
-    };
-    cmessage.onmousemove = function(event) {
-      document.querySelector('.angle-wrapper').style.display = 'none'
-    };
-    c.onmousemove = function(event) {
-      document.querySelector('.angle-wrapper').style.display = 'none'
-      getMousePos(c, event);
-    };
+})()</script><script>(function () {
+  // 只有首页有 #gitcalendar：别的页面不再加载 Vue、不再请求 GitHub 贡献数据，也不再覆盖 window.onscroll。
+  // 首页上等日历快滚进屏幕时才加载 Vue（原来每个页面都同步加载）并拉数据。
+  var gitcalendarBox = document.getElementById('gitcalendar')
+  if (!gitcalendarBox) return
 
-    function getMousePos(canvas, event) {
-      var rect = canvas.getBoundingClientRect();
-      var x = event.clientX - rect.left * (canvas.width / rect.width);
-      var y = event.clientY - rect.top * (canvas.height / rect.height);
-      //console.log("x:"+x+",y:"+y);
-      for (let item of gitcalendar.positionplusdata) {
-        let lenthx = x - item.x;
-        let lenthy = y - item.y;
-        //console.log(lenthx,lenthy);
-        if (0 < lenthx && lenthx < lineminwitdh) {
-          if (0 < lenthy && lenthy < lineminwitdh) {
-            //console.log(item.date,item.count)
-            document.querySelector('.angle-wrapper').style.display = 'block'
-            gitcalendar.span1 = item.date;
-            gitcalendar.span2 = item.count;
-            gitcalendar.x = event.clientX - 100;
-            gitcalendar.y = event.clientY - 60
+  function initGitcalendar () {
+    var gitcalendar = new Vue({
+      el: '#gitcalendar',
+      data: {
+        simplemode: false,
+        user: 'EdNovas',
+        fixed: 'fixed',
+        px: 'px',
+        x: '',
+        y: '',
+        span1: '',
+        span2: '',
+        month: ['一月', '二月', '三月', '四月', '五月', '六月', '七月', '八月', '九月', '十月', '十一月', '十二月'],
+        monthchange: [],
+        oneyearbeforeday: '',
+        thisday: '',
+        amonthago: '',
+        aweekago: '',
+        weekdatacore: 0,
+        datacore: 0,
+        total: 0,
+        datadate: '',
+        data: [],
+        positionplusdata: [],
+        firstweek: [],
+        lastweek: [],
+        beforeweek: [],
+        thisweekdatacore: 0,
+        mounthbeforeday: 0,
+        mounthfirstindex: 0,
+        crispedges: 'crispedges',
+        thisdayindex: 0,
+        amonthagoindex: 0,
+        amonthagoweek: [],
+        firstdate: [],
+        first2date: [],
+        montharrbefore: [],
+        monthindex: 0,
+        color: ['#ebedf0', '#fdcdec', '#fc9bd9', '#fa6ac5', '#f838b2', '#f5089f', '#c4067e', '#92055e', '#540336', '#48022f', '#30021f']
+      },
+      methods: {
+        selectStyle(data, event) {
+          document.querySelector('.angle-wrapper').style.display = 'block'
+          this.span1 = data.date;
+          this.span2 = data.count;
+          this.x = event.clientX - 100;
+          this.y = event.clientY - 60
+        },
+        outStyle() {
+          document.querySelector('.angle-wrapper').style.display = 'none'
+        },
+        thiscolor(x) {
+          if (x === 0) {
+            let i = parseInt(x / 2);
+            return this.color[0]
+          } else if (x < 2) {
+            return this.color[1]
+          } else if (x < 20) {
+            let i = parseInt(x / 2);
+            return this.color[i]
+          } else {
+            return this.color[9]
+          }
+        },
+      }
+    });
+    var apiurl = '' ? 'https:///api?' : 'https://gh-calendar.rschristian.dev/user/'
+    var githubapiurl = apiurl + gitcalendar.user;
+    //canvas绘图
+    function responsiveChart() {
+      let c = document.getElementById("gitcanvas");
+      if (c) {
+        let cmessage = document.getElementById("gitmessage");
+        let ctx = c.getContext("2d");
+        c.width = document.getElementById("gitcalendarcanvasbox").offsetWidth;
+        let linemaxwitdh = 0.96 * c.width / gitcalendar.data.length;
+        c.height = 9 * linemaxwitdh;
+        let lineminwitdh = 0.8 * linemaxwitdh;
+        let setposition = {
+          x: 0.02 * c.width,
+          y: 0.025 * c.width
+        };
+        for (let week in gitcalendar.data) {
+          weekdata = gitcalendar.data[week];
+          for (let day in weekdata) {
+            let dataitem = {
+              date: "",
+              count: "",
+              x: 0,
+              y: 0
+            };
+            gitcalendar.positionplusdata.push(dataitem);
+            ctx.fillStyle = gitcalendar.thiscolor(weekdata[day].count);
+            setposition.y = Math.round(setposition.y * 100) / 100;
+            dataitem.date = weekdata[day].date;
+            dataitem.count = weekdata[day].count;
+            dataitem.x = setposition.x;
+            dataitem.y = setposition.y;
+            ctx.fillRect(setposition.x, setposition.y, lineminwitdh, lineminwitdh);
+            setposition.y = setposition.y + linemaxwitdh
+          };
+          setposition.y = 0.025 * c.width;
+          setposition.x = setposition.x + linemaxwitdh
+        };
+        ctx.font = "600  Arial";
+        ctx.fillStyle = '#aaa';
+        ctx.fillText("日", 0, 1.9 * linemaxwitdh);
+        ctx.fillText("二", 0, 3.9 * linemaxwitdh);
+        ctx.fillText("四", 0, 5.9 * linemaxwitdh);
+        ctx.fillText("六", 0, 7.9 * linemaxwitdh);
+        let monthindexlist = c.width / 24;
+        for (let index in gitcalendar.monthchange) {
+          ctx.fillText(gitcalendar.monthchange[index], monthindexlist, 0.7 * linemaxwitdh);
+          monthindexlist = monthindexlist + c.width / 12
+        };
+        cmessage.onmousemove = function(event) {
+          document.querySelector('.angle-wrapper').style.display = 'none'
+        };
+        c.onmousemove = function(event) {
+          document.querySelector('.angle-wrapper').style.display = 'none'
+          getMousePos(c, event);
+        };
+
+        function getMousePos(canvas, event) {
+          var rect = canvas.getBoundingClientRect();
+          var x = event.clientX - rect.left * (canvas.width / rect.width);
+          var y = event.clientY - rect.top * (canvas.height / rect.height);
+          //console.log("x:"+x+",y:"+y);
+          for (let item of gitcalendar.positionplusdata) {
+            let lenthx = x - item.x;
+            let lenthy = y - item.y;
+            //console.log(lenthx,lenthy);
+            if (0 < lenthx && lenthx < lineminwitdh) {
+              if (0 < lenthy && lenthy < lineminwitdh) {
+                //console.log(item.date,item.count)
+                document.querySelector('.angle-wrapper').style.display = 'block'
+                gitcalendar.span1 = item.date;
+                gitcalendar.span2 = item.count;
+                gitcalendar.x = event.clientX - 100;
+                gitcalendar.y = event.clientY - 60
+              }
+            }
+            //if(0< x - item.x <lineminwitdh&&0< y - item.y <lineminwitdh){
+            //console.log(item.count,item.date);
+            //}
           }
         }
-        //if(0< x - item.x <lineminwitdh&&0< y - item.y <lineminwitdh){
-        //console.log(item.count,item.date);
-        //}
       }
     }
+    //数据统计算法
+    function addlastmonth() {
+      if (gitcalendar.thisdayindex === 0) {
+        thisweekcore(52);
+        thisweekcore(51);
+        thisweekcore(50);
+        thisweekcore(49);
+        thisweekcore(48);
+        gitcalendar.thisweekdatacore += gitcalendar.firstdate[6].count;
+        gitcalendar.amonthago = gitcalendar.firstdate[6].date
+      } else {
+        thisweekcore(52);
+        thisweekcore(51);
+        thisweekcore(50);
+        thisweekcore(49);
+        thisweek2core();
+        gitcalendar.amonthago = gitcalendar.first2date[gitcalendar.thisdayindex - 1].date
+      }
+    };
+
+    function thisweek2core() {
+      for (let i = gitcalendar.thisdayindex - 1; i < gitcalendar.first2date.length; i++) {
+        gitcalendar.thisweekdatacore += gitcalendar.first2date[i].count
+      }
+    };
+
+    function thisweekcore(index) {
+      for (let item of gitcalendar.data[index]) {
+        gitcalendar.thisweekdatacore += item.count
+      }
+    };
+
+    function addlastweek() {
+      for (let item of gitcalendar.lastweek) {
+        gitcalendar.weekdatacore += item.count
+      }
+    };
+
+    function addbeforeweek() {
+      for (let i = gitcalendar.thisdayindex; i < gitcalendar.beforeweek.length; i++) {
+        gitcalendar.weekdatacore += gitcalendar.beforeweek[i].count
+      }
+    };
+
+    function addweek(data) {
+      if (gitcalendar.thisdayindex === 6) {
+        gitcalendar.aweekago = gitcalendar.lastweek[0].date;
+        addlastweek()
+      } else {
+        lastweek = data.contributions[51];
+        gitcalendar.aweekago = lastweek[gitcalendar.thisdayindex + 1].date;
+        addlastweek();
+        addbeforeweek()
+      }
+    }
+
+    fetch(githubapiurl)
+      .then(data => data.json())
+      .then(data => {
+        // 接口偶尔返回空数据（{"total":0,"contributions":[]}），直接跳过，不报错
+        if (!data || !Array.isArray(data.contributions) || data.contributions.length < 53) return;
+        gitcalendar.data = data.contributions;
+        gitcalendar.total = data.total;
+        gitcalendar.first2date = gitcalendar.data[48];
+        gitcalendar.firstdate = gitcalendar.data[47];
+        gitcalendar.firstweek = data.contributions[0];
+        gitcalendar.lastweek = data.contributions[52];
+        gitcalendar.beforeweek = data.contributions[51];
+        gitcalendar.thisdayindex = gitcalendar.lastweek.length - 1;
+        gitcalendar.thisday = gitcalendar.lastweek[gitcalendar.thisdayindex].date;
+        gitcalendar.oneyearbeforeday = gitcalendar.firstweek[0].date;
+        gitcalendar.monthindex = gitcalendar.thisday.substring(5, 7) * 1;
+        gitcalendar.montharrbefore = gitcalendar.month.splice(gitcalendar.monthindex, 12 - gitcalendar.monthindex);
+        gitcalendar.monthchange = gitcalendar.montharrbefore.concat(gitcalendar.month);
+        addweek(data);
+        addlastmonth();
+        responsiveChart();
+      })
+      .catch(function(error) {
+        console.log(error);
+      });
+
+    //手机版更换为svg绘制
+    var _canvasBox = document.getElementById("gitcalendarcanvasbox");
+    if (_canvasBox && _canvasBox.offsetWidth < 500) {
+      gitcalendar.simplemode = false
+    }
+
+    //当改变窗口大小时重新绘制canvas
+    window.onresize = function() {
+      if (gitcalendar.simplemode) responsiveChart()
+    }
+
+    //解决滚动滑轮时出现的标签显示
+    window.onscroll = function() {
+      if (document.querySelector('.angle-wrapper')) {
+        document.querySelector('.angle-wrapper').style.display = 'none'
+      }
+    };
   }
-}
-//数据统计算法
-function addlastmonth() {
-  if (gitcalendar.thisdayindex === 0) {
-    thisweekcore(52);
-    thisweekcore(51);
-    thisweekcore(50);
-    thisweekcore(49);
-    thisweekcore(48);
-    gitcalendar.thisweekdatacore += gitcalendar.firstdate[6].count;
-    gitcalendar.amonthago = gitcalendar.firstdate[6].date
+
+  var started = false
+  function startGitcalendar () {
+    if (started) return
+    started = true
+    if (typeof Vue === 'function') initGitcalendar()
+    else getScript('https://cdn.jsdelivr.net/npm/vue@2.6.11').then(initGitcalendar)
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting })) {
+        io.disconnect()
+        startGitcalendar()
+      }
+    }, { rootMargin: '0px 0px -40px 0px' }) // 日历紧挨着首屏下边，要真正滚进来一点才加载
+    io.observe(gitcalendarBox)
+    // 访客一开始滚动就先下载 Vue，日历滚进来时多半已经画好
+    window.addEventListener('scroll', startGitcalendar, { once: true, passive: true })
   } else {
-    thisweekcore(52);
-    thisweekcore(51);
-    thisweekcore(50);
-    thisweekcore(49);
-    thisweek2core();
-    gitcalendar.amonthago = gitcalendar.first2date[gitcalendar.thisdayindex - 1].date
+    startGitcalendar()
   }
-};
-
-function thisweek2core() {
-  for (let i = gitcalendar.thisdayindex - 1; i < gitcalendar.first2date.length; i++) {
-    gitcalendar.thisweekdatacore += gitcalendar.first2date[i].count
-  }
-};
-
-function thisweekcore(index) {
-  for (let item of gitcalendar.data[index]) {
-    gitcalendar.thisweekdatacore += item.count
-  }
-};
-
-function addlastweek() {
-  for (let item of gitcalendar.lastweek) {
-    gitcalendar.weekdatacore += item.count
-  }
-};
-
-function addbeforeweek() {
-  for (let i = gitcalendar.thisdayindex; i < gitcalendar.beforeweek.length; i++) {
-    gitcalendar.weekdatacore += gitcalendar.beforeweek[i].count
-  }
-};
-
-function addweek(data) {
-  if (gitcalendar.thisdayindex === 6) {
-    gitcalendar.aweekago = gitcalendar.lastweek[0].date;
-    addlastweek()
-  } else {
-    lastweek = data.contributions[51];
-    gitcalendar.aweekago = lastweek[gitcalendar.thisdayindex + 1].date;
-    addlastweek();
-    addbeforeweek()
-  }
-}
-
-fetch(githubapiurl)
-  .then(data => data.json())
-  .then(data => {
-    gitcalendar.data = data.contributions;
-    gitcalendar.total = data.total;
-    gitcalendar.first2date = gitcalendar.data[48];
-    gitcalendar.firstdate = gitcalendar.data[47];
-    gitcalendar.firstweek = data.contributions[0];
-    gitcalendar.lastweek = data.contributions[52];
-    gitcalendar.beforeweek = data.contributions[51];
-    gitcalendar.thisdayindex = gitcalendar.lastweek.length - 1;
-    gitcalendar.thisday = gitcalendar.lastweek[gitcalendar.thisdayindex].date;
-    gitcalendar.oneyearbeforeday = gitcalendar.firstweek[0].date;
-    gitcalendar.monthindex = gitcalendar.thisday.substring(5, 7) * 1;
-    gitcalendar.montharrbefore = gitcalendar.month.splice(gitcalendar.monthindex, 12 - gitcalendar.monthindex);
-    gitcalendar.monthchange = gitcalendar.montharrbefore.concat(gitcalendar.month);
-    addweek(data);
-    addlastmonth();
-    responsiveChart();
-  })
-  .catch(function(error) {
-    console.log(error);
-  });
-
-//手机版更换为svg绘制
-var _canvasBox = document.getElementById("gitcalendarcanvasbox");
-if (_canvasBox && _canvasBox.offsetWidth < 500) {
-  gitcalendar.simplemode = false
-}
-
-//当改变窗口大小时重新绘制canvas
-window.onresize = function() {
-  if (gitcalendar.simplemode) responsiveChart()
-}
-
-//解决滚动滑轮时出现的标签显示
-window.onscroll = function() {
-  if (document.querySelector('.angle-wrapper')) {
-    document.querySelector('.angle-wrapper').style.display = 'none'
-  }
-};</script></div><script defer src="/live2d-widget/autoload.js"></script><script src = "/js/smoothscrolling.js"></script><script id="click-show-text" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/click-show-text.min.js" data-mobile="true" data-text="LOVE YOU ❤" data-fontsize="17px" data-random="false" async="async"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div><script>(function (w, d, s, id) {
+})()</script></div><script defer src="/live2d-widget/autoload.js"></script><script src = "/js/smoothscrolling.js"></script><script id="click-show-text" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/click-show-text.min.js" data-mobile="true" data-text="LOVE YOU ❤" data-fontsize="17px" data-random="false" async="async"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div><script>(function (w, d, s, id) {
             if (typeof (w.webpushr) !== 'undefined') return; w.webpushr = w.webpushr || function () { (w.webpushr.q = w.webpushr.q || []).push(arguments) }; var js, fjs = d.getElementsByTagName(s)[0]; js = d.createElement(s); js.id = id; js.async = 1; js.src = "https://cdn.webpushr.com/app.min.js";fjs.parentNode.appendChild(js);}(window, document, 'script', 'webpushr-jssdk'));webpushr('setup', { 'sw': 'none', 'key': 'BKopqw2sndqlCRgR180vtiuWkmgwWUs-JztYwDNvno_kE7h9x2FYp7bLbT01h5rkgnAp_hGBA7MmYayEYDDLTfE' });</script><script async>window.onload=function(){var a=document.createElement('script'),b=document.getElementsByTagName('script')[0];a.type='text/javascript',a.async=!0,a.src='/sw-register.js?v='+Date.now(),b.parentNode.insertBefore(a,b)};</script></body></html>
